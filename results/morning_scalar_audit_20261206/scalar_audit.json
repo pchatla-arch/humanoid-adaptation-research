@@ -1,0 +1,115 @@
+{
+  "validation": "Five completed stages with registered 20M step target, successful published Orbax commit at 21,790,720, all record CRC32C verified; byte size and immutable blob SHA matched manifest/tree readback. Source SHA256 inventory present but not independently recomputed. Partial memory .085 s2 and fine-tune .055 s3 excluded. No binary checkpoint restore; training metrics not matched evaluation.",
+  "audit": [
+    {
+      "stage": "finetune_dr_055_s2",
+      "ref": "cd1cc2d3b780aed0b294b2a3a624048ffa505b51",
+      "path": "artifacts/claude-s2/logs/finetune_dr_055_s2/G1ActuatorDR-20261206-072731/events.out.tfevents.1796542051.4f9abcbff991",
+      "sha": "6629d514d4fd14f236a7747c43b7217f0ce5937e",
+      "recordCount": 1487,
+      "scalarCount": 1486,
+      "maxStep": 21790720,
+      "rewardFirst": {
+        "stage": "finetune_dr_055_s2",
+        "step": 0,
+        "tag": "eval/episode_reward",
+        "value": 6.29160213470459
+      },
+      "rewardLast": {
+        "stage": "finetune_dr_055_s2",
+        "step": 21790720,
+        "tag": "eval/episode_reward",
+        "value": 6.268857002258301
+      },
+      "rewardPoints": 20
+    },
+    {
+      "stage": "finetune_dr_070_s2",
+      "ref": "cd1cc2d3b780aed0b294b2a3a624048ffa505b51",
+      "path": "artifacts/claude-s2/logs/finetune_dr_070_s2/G1ActuatorDR-20261206-071805/events.out.tfevents.1796541485.4f9abcbff991",
+      "sha": "c593799f5dcc5f8433c4b945dd1b07d5c2a04c5e",
+      "recordCount": 1487,
+      "scalarCount": 1486,
+      "maxStep": 21790720,
+      "rewardFirst": {
+        "stage": "finetune_dr_070_s2",
+        "step": 0,
+        "tag": "eval/episode_reward",
+        "value": 6.965456962585449
+      },
+      "rewardLast": {
+        "stage": "finetune_dr_070_s2",
+        "step": 21790720,
+        "tag": "eval/episode_reward",
+        "value": 7.401059150695801
+      },
+      "rewardPoints": 20
+    },
+    {
+      "stage": "finetune_dr_085_s2",
+      "ref": "cd1cc2d3b780aed0b294b2a3a624048ffa505b51",
+      "path": "artifacts/claude-s2/logs/finetune_dr_085_s2/G1ActuatorDR-20261206-070740/events.out.tfevents.1796540860.4f9abcbff991",
+      "sha": "dd86861f33163db7c831c37e40455a79f8f5a9fa",
+      "recordCount": 1487,
+      "scalarCount": 1486,
+      "maxStep": 21790720,
+      "rewardFirst": {
+        "stage": "finetune_dr_085_s2",
+        "step": 0,
+        "tag": "eval/episode_reward",
+        "value": 7.628795146942139
+      },
+      "rewardLast": {
+        "stage": "finetune_dr_085_s2",
+        "step": 21790720,
+        "tag": "eval/episode_reward",
+        "value": 7.5943779945373535
+      },
+      "rewardPoints": 20
+    },
+    {
+      "stage": "finetune_dr_070_s3",
+      "ref": "bb36fc530418ad4d9d13b0153f8ec8f0fa4b2727",
+      "path": "artifacts/claude-s3/logs/finetune_dr_070_s3/G1ActuatorDR-20261206-072118/events.out.tfevents.1796541678.d3073e2d2d4b",
+      "sha": "0f3c6bbf5c3d2d40658ec7488613f8781d255a20",
+      "recordCount": 1487,
+      "scalarCount": 1486,
+      "maxStep": 21790720,
+      "rewardFirst": {
+        "stage": "finetune_dr_070_s3",
+        "step": 0,
+        "tag": "eval/episode_reward",
+        "value": 6.9524827003479
+      },
+      "rewardLast": {
+        "stage": "finetune_dr_070_s3",
+        "step": 21790720,
+        "tag": "eval/episode_reward",
+        "value": 7.511098861694336
+      },
+      "rewardPoints": 20
+    },
+    {
+      "stage": "finetune_dr_085_s3",
+      "ref": "bb36fc530418ad4d9d13b0153f8ec8f0fa4b2727",
+      "path": "artifacts/claude-s3/logs/finetune_dr_085_s3/G1ActuatorDR-20261206-070959/events.out.tfevents.1796540999.d3073e2d2d4b",
+      "sha": "f4d77ebe560a37f52129a1e0c9cfd46e87d5072c",
+      "recordCount": 1487,
+      "scalarCount": 1486,
+      "maxStep": 21790720,
+      "rewardFirst": {
+        "stage": "finetune_dr_085_s3",
+        "step": 0,
+        "tag": "eval/episode_reward",
+        "value": 7.271024703979492
+      },
+      "rewardLast": {
+        "stage": "finetune_dr_085_s3",
+        "step": 21790720,
+        "tag": "eval/episode_reward",
+        "value": 7.8707780838012695
+      },
+      "rewardPoints": 20
+    }
+  ]
+}
