@@ -1,0 +1,553 @@
+=0.6.1
+ + websocket-client==1.9.2
+ + websockets==17.3
+ + werkzeug==3.1.9
+ + widgetsnbextension==4.0.16
+ + wrapt==2.5.1
+ + xxhash==4.0.2
+ + zipp==4.1.2
+
+Verifying pinned package versions and JAX GPU execution.
+jax==0.12.0.1
+jaxlib==0.12.0.1
+jax-cuda12-plugin==0.12.0.1
+jax-cuda12-pjrt==0.12.0.1
+brax==0.14.2
+mujoco==3.16.0
+mujoco-mjx==3.16.0
+warp-lang==1.18.0
+tensorboardx==2.6.5
+matplotlib==3.11.2
+JAX devices: [CudaDevice(id=0)]
+JAX GPU execution: passed
+
+Fresh pinned environment installed and verified.
+Activate it with:
+  source /workspace/mujoco_playground/rss2025/.venv/bin/activate
+No training was started.
+
+Bootstrap exit status: 0
+Provenance: /workspace/.foresight-bootstrap/attempts/20261206T071717Z_VvVU19
+JAX devices: [CudaDevice(id=0)]
+PASS: paired fixture, headroom, action swap, trace loss re-derivation, rendering (synthetic only).
+PASS: duplicate rejected
+{
+  "stage": "smoke",
+  "cells": 15,
+  "episodes": 30,
+  "seed": 61050,
+  "upstream_pin": "012c30810c4a5d4d062327b96c2cbea06c0a1410",
+  "output": "/workspace/decide-runpod/runs/g1_smoke_20261206T071707Z_161",
+  "cell_list": [
+    [
+      "healthy",
+      "none",
+      -1
+    ],
+    [
+      "healthy",
+      "w000",
+      0
+    ],
+    [
+      "healthy",
+      "w100",
+      0
+    ],
+    [
+      "healthy",
+      "derate50",
+      0
+    ],
+    [
+      "healthy",
+      "w100",
+      5
+    ],
+    [
+      "motor_055",
+      "none",
+      -1
+    ],
+    [
+      "motor_055",
+      "w000",
+      0
+    ],
+    [
+      "motor_055",
+      "w100",
+      0
+    ],
+    [
+      "motor_055",
+      "derate50",
+      0
+    ],
+    [
+      "motor_055",
+      "w100",
+      5
+    ],
+    [
+      "sensor_055",
+      "none",
+      -1
+    ],
+    [
+      "sensor_055",
+      "w000",
+      0
+    ],
+    [
+      "sensor_055",
+      "w100",
+      0
+    ],
+    [
+      "sensor_055",
+      "derate50",
+      0
+    ],
+    [
+      "sensor_055",
+      "w100",
+      5
+    ]
+  ]
+}
+healthy__none__d-1: 2 episodes; 46.8s
+healthy__w000__d0: 2 episodes; 31.4s
+healthy__w100__d0: 2 episodes; 30.7s
+healthy__derate50__d0: 2 episodes; 31.5s
+healthy__w100__d5: 2 episodes; 33.2s
+motor_055__none__d-1: 2 episodes; 33.1s
+motor_055__w000__d0: 2 episodes; 30.9s
+motor_055__w100__d0: 2 episodes; 33.2s
+motor_055__derate50__d0: 2 episodes; 32.5s
+motor_055__w100__d5: 2 episodes; 32.7s
+sensor_055__none__d-1: 2 episodes; 32.4s
+sensor_055__w000__d0: 2 episodes; 34.3s
+sensor_055__w100__d0: 2 episodes; 31.4s
+sensor_055__derate50__d0: 2 episodes; 33.5s
+sensor_055__w100__d5: 2 episodes; 31.3s
+PASS: complete actual JAX smoke, paired state/effort identity, scheduled intervention/derating and requested bounds.
+Validated 15 cells x 2 paired IDs. Exploratory headroom only; see cells.csv and headroom.json.
+RUN=/workspace/decide-runpod/runs/g1_smoke_20261206T071707Z_161
+ANALYSIS=/workspace/decide-runpod/runs/g1_smoke_20261206T071707Z_161_analysis
+DECIDE exit=0 | run=/workspace/decide-runpod/runs/g1_smoke_20261206T071707Z_161 | log=/workspace/decide-runpod/logs/g1_smoke_20261206T071707Z_161.log
+STOP the pod in RunPod after preserving data. The timeout stops the experiment, not billing.
+PHASE screen (limit=55 min)
+NVIDIA RTX A6000, 595.112.07, 46068 MiB
+JAX devices: [CudaDevice(id=0)]
+PASS: paired fixture, headroom, action swap, trace loss re-derivation, rendering (synthetic only).
+PASS: duplicate rejected
+PASS: complete actual JAX smoke, paired state/effort identity, scheduled intervention/derating and requested bounds.
+{
+  "stage": "screen",
+  "cells": 75,
+  "episodes": 600,
+  "seed": 61050,
+  "upstream_pin": "012c30810c4a5d4d062327b96c2cbea06c0a1410",
+  "output": "/workspace/decide-runpod/runs/g1_screen_20261206T073323Z_2973",
+  "cell_list": [
+    [
+      "healthy",
+      "w000",
+      0
+    ],
+    [
+      "healthy",
+      "w025",
+      0
+    ],
+    [
+      "healthy",
+      "w050",
+      0
+    ],
+    [
+      "healthy",
+      "w075",
+      0
+    ],
+    [
+      "healthy",
+      "w100",
+      0
+    ],
+    [
+      "healthy",
+      "derate50",
+      0
+    ],
+    [
+      "healthy",
+      "stop",
+      0
+    ],
+    [
+      "motor_070",
+      "w000",
+      0
+    ],
+    [
+      "motor_070",
+      "w025",
+      0
+    ],
+    [
+      "motor_070",
+      "w050",
+      0
+    ],
+    [
+      "motor_070",
+      "w075",
+      0
+    ],
+    [
+      "motor_070",
+      "w100",
+      0
+    ],
+    [
+      "motor_070",
+      "derate50",
+      0
+    ],
+    [
+      "motor_070",
+      "stop",
+      0
+    ],
+    [
+      "sensor_070",
+      "w000",
+      0
+    ],
+    [
+      "sensor_070",
+      "w025",
+      0
+    ],
+    [
+      "sensor_070",
+      "w050",
+      0
+    ],
+    [
+      "sensor_070",
+      "w075",
+      0
+    ],
+    [
+      "sensor_070",
+      "w100",
+      0
+    ],
+    [
+      "sensor_070",
+      "derate50",
+      0
+    ],
+    [
+      "sensor_070",
+      "stop",
+      0
+    ],
+    [
+      "motor_055",
+      "w000",
+      0
+    ],
+    [
+      "motor_055",
+      "w025",
+      0
+    ],
+    [
+      "motor_055",
+      "w050",
+      0
+    ],
+    [
+      "motor_055",
+      "w075",
+      0
+    ],
+    [
+      "motor_055",
+      "w100",
+      0
+    ],
+    [
+      "motor_055",
+      "derate50",
+      0
+    ],
+    [
+      "motor_055",
+      "stop",
+      0
+    ],
+    [
+      "sensor_055",
+      "w000",
+      0
+    ],
+    [
+      "sensor_055",
+      "w025",
+      0
+    ],
+    [
+      "sensor_055",
+      "w050",
+      0
+    ],
+    [
+      "sensor_055",
+      "w075",
+      0
+    ],
+    [
+      "sensor_055",
+      "w100",
+      0
+    ],
+    [
+      "sensor_055",
+      "derate50",
+      0
+    ],
+    [
+      "sensor_055",
+      "stop",
+      0
+    ],
+    [
+      "healthy",
+      "none",
+      -1
+    ],
+    [
+      "healthy",
+      "estimated_inverse",
+      -1
+    ],
+    [
+      "healthy",
+      "heuristic_gate",
+      -1
+    ],
+    [
+      "healthy",
+      "alias_minimax",
+      -1
+    ],
+    [
+      "healthy",
+      "wm_cautious",
+      -1
+    ],
+    [
+      "healthy",
+      "oracle",
+      -1
+    ],
+    [
+      "motor_070",
+      "none",
+      -1
+    ],
+    [
+      "motor_070",
+      "estimated_inverse",
+      -1
+    ],
+    [
+      "motor_070",
+      "heuristic_gate",
+      -1
+    ],
+    [
+      "motor_070",
+      "alias_minimax",
+      -1
+    ],
+    [
+      "motor_070",
+      "wm_cautious",
+      -1
+    ],
+    [
+      "motor_070",
+      "oracle",
+      -1
+    ],
+    [
+      "sensor_070",
+      "none",
+      -1
+    ],
+    [
+      "sensor_070",
+      "estimated_inverse",
+      -1
+    ],
+    [
+      "sensor_070",
+      "heuristic_gate",
+      -1
+    ],
+    [
+      "sensor_070",
+      "alias_minimax",
+      -1
+    ],
+    [
+      "sensor_070",
+      "wm_cautious",
+      -1
+    ],
+    [
+      "sensor_070",
+      "oracle",
+      -1
+    ],
+    [
+      "motor_055",
+      "none",
+      -1
+    ],
+    [
+      "motor_055",
+      "estimated_inverse",
+      -1
+    ],
+    [
+      "motor_055",
+      "heuristic_gate",
+      -1
+    ],
+    [
+      "motor_055",
+      "alias_minimax",
+      -1
+    ],
+    [
+      "motor_055",
+      "wm_cautious",
+      -1
+    ],
+    [
+      "motor_055",
+      "oracle",
+      -1
+    ],
+    [
+      "sensor_055",
+      "none",
+      -1
+    ],
+    [
+      "sensor_055",
+      "estimated_inverse",
+      -1
+    ],
+    [
+      "sensor_055",
+      "heuristic_gate",
+      -1
+    ],
+    [
+      "sensor_055",
+      "alias_minimax",
+      -1
+    ],
+    [
+      "sensor_055",
+      "wm_cautious",
+      -1
+    ],
+    [
+      "sensor_055",
+      "oracle",
+      -1
+    ],
+    [
+      "healthy",
+      "finetuned_none",
+      -1
+    ],
+    [
+      "healthy",
+      "history_none",
+      -1
+    ],
+    [
+      "motor_070",
+      "finetuned_none",
+      -1
+    ],
+    [
+      "motor_070",
+      "history_none",
+      -1
+    ],
+    [
+      "sensor_070",
+      "finetuned_none",
+      -1
+    ],
+    [
+      "sensor_070",
+      "history_none",
+      -1
+    ],
+    [
+      "motor_055",
+      "finetuned_none",
+      -1
+    ],
+    [
+      "motor_055",
+      "history_none",
+      -1
+    ],
+    [
+      "sensor_055",
+      "finetuned_none",
+      -1
+    ],
+    [
+      "sensor_055",
+      "history_none",
+      -1
+    ]
+  ]
+}
+healthy__w000__d0: 8 episodes; 113.1s
+healthy__w025__d0: 8 episodes; 45.2s
+healthy__w050__d0: 8 episodes; 47.0s
+healthy__w075__d0: 8 episodes; 46.7s
+healthy__w100__d0: 8 episodes; 46.4s
+healthy__derate50__d0: 8 episodes; 46.3s
+healthy__stop__d0: 8 episodes; 43.5s
+motor_070__w000__d0: 8 episodes; 42.9s
+motor_070__w025__d0: 8 episodes; 43.5s
+motor_070__w050__d0: 8 episodes; 47.0s
+motor_070__w075__d0: 8 episodes; 45.8s
+motor_070__w100__d0: 8 episodes; 48.6s
+motor_070__derate50__d0: 8 episodes; 48.8s
+motor_070__stop__d0: 8 episodes; 55.4s
+sensor_070__w000__d0: 8 episodes; 52.5s
+sensor_070__w025__d0: 8 episodes; 56.3s
+sensor_070__w050__d0: 8 episodes; 47.9s
+sensor_070__w075__d0: 8 episodes; 51.4s
+sensor_070__w100__d0: 8 episodes; 53.1s
+sensor_070__derate50__d0: 8 episodes; 60.1s
+sensor_070__stop__d0: 8 episodes; 64.7s
+motor_055__w000__d0: 8 episodes; 60.5s
+motor_055__w025__d0: 8 episodes; 52.9s

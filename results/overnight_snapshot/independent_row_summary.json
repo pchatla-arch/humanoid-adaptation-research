@@ -1,0 +1,549 @@
+[
+  {
+    "seed": "seed61050",
+    "pod": "u6lrn7uhr1avs6",
+    "run": "g1_screen_20261206T073323Z_2973",
+    "captured": "2026-12-06T07:56:53.908607+00:00",
+    "rows": 184,
+    "expected": 600,
+    "complete": false,
+    "dup": 0,
+    "bad": 0,
+    "cells": [
+      {
+        "cell": "healthy|w000|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.026357664028182626,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "healthy|w025|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.02648445265367627,
+        "maxCorrection": 0.16470631957054138,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      },
+      {
+        "cell": "healthy|w050|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.02644588565453887,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      },
+      {
+        "cell": "healthy|w075|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.026730530662462115,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      },
+      {
+        "cell": "healthy|w100|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.026544810738414526,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      },
+      {
+        "cell": "healthy|derate50|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.0399535468313843,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "healthy|stop|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.07048566034063697,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "motor_070|w000|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.07237116247415543,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "motor_070|w025|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.03600220428779721,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      },
+      {
+        "cell": "motor_070|w050|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.03206900227814913,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      },
+      {
+        "cell": "motor_070|w075|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.030569742433726788,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      },
+      {
+        "cell": "motor_070|w100|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.03152321116067469,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      },
+      {
+        "cell": "motor_070|derate50|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.05970487743616104,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "motor_070|stop|0",
+        "n": 8,
+        "fail": 1,
+        "loss": 0.2630145773291588,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "sensor_070|w000|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.02639968995936215,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "sensor_070|w025|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.025745003717020154,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      },
+      {
+        "cell": "sensor_070|w050|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.025023503229022026,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      },
+      {
+        "cell": "sensor_070|w075|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.025783702731132507,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      },
+      {
+        "cell": "sensor_070|w100|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.02716975286602974,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      },
+      {
+        "cell": "sensor_070|derate50|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.04025697545148432,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "sensor_070|stop|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.07039271667599678,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "motor_055|w000|0",
+        "n": 8,
+        "fail": 8,
+        "loss": 2.4357381612062454,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "motor_055|w025|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.28799788001924753,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      }
+    ]
+  },
+  {
+    "seed": "seed61050",
+    "pod": "u6lrn7uhr1avs6",
+    "run": "g1_smoke_20261206T071707Z_161",
+    "captured": "2026-12-06T07:56:53.908607+00:00",
+    "rows": 30,
+    "expected": 30,
+    "complete": true,
+    "dup": 0,
+    "bad": 0,
+    "cells": [
+      {
+        "cell": "healthy|none|-1",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.026929287239909172,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "healthy|w000|0",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.026929287239909172,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "healthy|w100|0",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.026136105880141258,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      },
+      {
+        "cell": "healthy|derate50|0",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.03907295782119036,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "healthy|w100|5",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.027564793825149536,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      },
+      {
+        "cell": "motor_055|none|-1",
+        "n": 2,
+        "fail": 2,
+        "loss": 2.5571649074554443,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "motor_055|w000|0",
+        "n": 2,
+        "fail": 2,
+        "loss": 2.5571649074554443,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "motor_055|w100|0",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.0499709602445364,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      },
+      {
+        "cell": "motor_055|derate50|0",
+        "n": 2,
+        "fail": 2,
+        "loss": 2.3888524770736694,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "motor_055|w100|5",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.03844454512000084,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      },
+      {
+        "cell": "sensor_055|none|-1",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.026929287239909172,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "sensor_055|w000|0",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.026929287239909172,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "sensor_055|w100|0",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.026911991648375988,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      },
+      {
+        "cell": "sensor_055|derate50|0",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.03907295782119036,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "sensor_055|w100|5",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.029114006087183952,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      }
+    ]
+  },
+  {
+    "seed": "seed62050",
+    "pod": "mwxat1sfoav4jd",
+    "run": "g1_screen_20261206T075235Z_2915",
+    "captured": "2026-12-06T07:56:56.142503+00:00",
+    "rows": 16,
+    "expected": 600,
+    "complete": false,
+    "dup": 0,
+    "bad": 0,
+    "cells": [
+      {
+        "cell": "healthy|w000|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.024044081568717957,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "healthy|w025|0",
+        "n": 8,
+        "fail": 0,
+        "loss": 0.024146797601133585,
+        "maxCorrection": 0.16496844589710236,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      }
+    ]
+  },
+  {
+    "seed": "seed62050",
+    "pod": "mwxat1sfoav4jd",
+    "run": "g1_smoke_20261206T073916Z_152",
+    "captured": "2026-12-06T07:56:56.142503+00:00",
+    "rows": 30,
+    "expected": 30,
+    "complete": true,
+    "dup": 0,
+    "bad": 0,
+    "cells": [
+      {
+        "cell": "healthy|none|-1",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.03741064574569464,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "healthy|w000|0",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.03741064574569464,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "healthy|w100|0",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.03475127834826708,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      },
+      {
+        "cell": "healthy|derate50|0",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.05679481662809849,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "healthy|w100|5",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.03655412979424,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      },
+      {
+        "cell": "motor_055|none|-1",
+        "n": 2,
+        "fail": 2,
+        "loss": 2.339899182319641,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "motor_055|w000|0",
+        "n": 2,
+        "fail": 2,
+        "loss": 2.339899182319641,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "motor_055|w100|0",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.042395392432808876,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      },
+      {
+        "cell": "motor_055|derate50|0",
+        "n": 2,
+        "fail": 2,
+        "loss": 1.8469798564910889,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "motor_055|w100|5",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.044052790850400925,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      },
+      {
+        "cell": "sensor_055|none|-1",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.03741064574569464,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "sensor_055|w000|0",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.03741064574569464,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "sensor_055|w100|0",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.04648357257246971,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      },
+      {
+        "cell": "sensor_055|derate50|0",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.05679481662809849,
+        "maxCorrection": 0,
+        "maxSlew": 0,
+        "nonfinite": 0
+      },
+      {
+        "cell": "sensor_055|w100|5",
+        "n": 2,
+        "fail": 0,
+        "loss": 0.04462764598429203,
+        "maxCorrection": 0.20000000298023224,
+        "maxSlew": 2.000000238418579,
+        "nonfinite": 0
+      }
+    ]
+  }
+]
