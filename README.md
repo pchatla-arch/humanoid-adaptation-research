@@ -27,3 +27,11 @@ Preserve the execution of a frozen deep reinforcement learning locomotion policy
 See [AGENTS.md](AGENTS.md) for review and experiment rules. Public repository: do not publish credentials, employer material, restricted data or unpublished third-party artifacts. No additional dataset or paid compute is authorized by repository initialization. Existing coursework stays in [anticipatory-balance](https://github.com/pchatla-arch/anticipatory-balance). Historical planning documents under docs/archive/ are retained for provenance, not current instructions. All new runs must have a frozen manifest, immutable outputs and independent numerical verification.
 
 The analytical script and legacy comparator module are imported research prototypes, not a standalone humanoid simulator. Full integration and new results are pending. Licensing for the new repository is deferred to the owner; no new license is asserted.
+
+## Feasibility implementation (review branch only)
+
+- [Rendered full system design and historical plots](docs/architecture/SYSTEM_DESIGN.md)
+- [Execution runbook](experiments/g1/RUNBOOK.md)
+- [Imported historical raw data and provenance](results/historical/README.md)
+
+Code and rendered historical evidence prepared. New G1 integration and experimental results pending. Main branch remains HOLD pending owner review.

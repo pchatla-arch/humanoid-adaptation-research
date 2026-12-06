@@ -1,0 +1,5 @@
+# Dedicated DECIDE overnight diagnostic
+
+The owner requested execution on December 5, 2026 PT. This script wraps the reviewed launcher at 83fc2953adb1eec1d575fa62872f437a18771646, on an isolated pod with persistent storage. It validates the smoke before screen; all runs are exploratory. A hard process budget and separate external/in-pod stop guards limit cost. It does not publish from the pod or embed credentials; supervisor relays actual results. No timing sweep or new learned controller in this chain. Do not launch on a shared training pod.
+
+The supervisor checks original-command loss, matched IDs, finite results, requested constraints, traces, and reports completion only after actual evidence. The proposed 0.01 absolute-loss/extra-termination development margin is a screening heuristic, not a confirmatory significance test. No automatic continuation if smoke fails.
