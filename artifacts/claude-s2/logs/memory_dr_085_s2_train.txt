@@ -201,3 +201,5 @@ Module _update_gradient_grad__locals__kernel_59bde3df 59bde3d load on device 'cu
 Module _update_gradient_h_incremental_sparse__locals__kernel_6f6af2f7 6f6af2f load on device 'cuda:0' took 0.73 ms  (cached)
 Module _update_gradient_cholesky_blocked_skip_unchanged__locals__kernel_44ea2360 ff6b389 load on device 'cuda:0' took 1.93 ms  (cached)
 Module _solve_done__locals__kernel_48fab61a 48fab61 load on device 'cuda:0' took 0.75 ms  (cached)
+Module _next_time_builder__locals___next_time_d06efcdc d06efcd load on device 'cuda:0' took 1.13 ms  (cached)
+0: reward=-5.018
