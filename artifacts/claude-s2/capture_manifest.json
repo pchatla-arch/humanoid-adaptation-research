@@ -4,7 +4,7 @@
   "source_checkout_at_snapshot": "152ca8849e638234fbea493ce7a6c9d7c1e671d3",
   "pod": "aieuza0vb38x2u",
   "kind": "s2",
-  "captured_utc": "2026-12-06T07:36:53.829287+00:00",
+  "captured_utc": "2026-12-06T07:37:41.700849+00:00",
   "files": {
     "checkpoints/finetune_dr_055_s2/000021790720/_CHECKPOINT_METADATA": {
       "bytes": 258,
@@ -485,6 +485,18 @@
     "logs/finetune_dr_085_s2_train.txt": {
       "bytes": 16527,
       "sha256": "6d9af9c9a0a56ed6f3cdb2b0cfe3387aafdea731a08f86196015a61e3e7c8983"
+    },
+    "logs/memory_dr_085_s2/G1ActuatorDR-20261206-073656/events.out.tfevents.1796542616.4f9abcbff991": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "logs/memory_dr_085_s2/manifest.json": {
+      "bytes": 579,
+      "sha256": "c870f3ff50b769806b3be559f9a71aed0f933757e84b50bf1e5d16bab9d1b079"
+    },
+    "logs/memory_dr_085_s2_train.txt": {
+      "bytes": 8355,
+      "sha256": "63aed117cbc9ee82b156c6b38fb359ef8890ca0b59e86949c33e092a8809bc18"
     }
   }
 }
