@@ -4,7 +4,7 @@
   "source_checkout_at_snapshot": "152ca8849e638234fbea493ce7a6c9d7c1e671d3",
   "pod": "aieuza0vb38x2u",
   "kind": "s2",
-  "captured_utc": "2026-12-06T07:38:30.901816+00:00",
+  "captured_utc": "2026-12-06T07:39:21.955867+00:00",
   "files": {
     "checkpoints/finetune_dr_055_s2/000021790720/_CHECKPOINT_METADATA": {
       "bytes": 258,
@@ -487,8 +487,8 @@
       "sha256": "6d9af9c9a0a56ed6f3cdb2b0cfe3387aafdea731a08f86196015a61e3e7c8983"
     },
     "logs/memory_dr_085_s2/G1ActuatorDR-20261206-073656/events.out.tfevents.1796542616.4f9abcbff991": {
-      "bytes": 3790,
-      "sha256": "b66dfd8573b49008d78f12bfcebbce9c0a3172c46a5d03c8eddd67fb90c4de1b"
+      "bytes": 4147,
+      "sha256": "004b13df131e2b40188cd99a02eccf7ac3759045afabb7b471836bd99b4d01da"
     },
     "logs/memory_dr_085_s2/manifest.json": {
       "bytes": 579,
