@@ -1,0 +1,124 @@
+{
+  "captured_utc": "2026-12-06T08:17:39.473562+00:00",
+  "pod": "ld95fuhtf8jwrq",
+  "stage": "interim; screen incomplete unless explicit completion marker",
+  "runinfo": {
+    "g1_references_20261206T075505Z_128": {
+      "stage": "screen",
+      "planned_cells": 40,
+      "planned_rows": 320,
+      "captured_rows": 112,
+      "cell_sizes": {
+        "8": 14
+      },
+      "complete_unique_cells": 14,
+      "completion_marker": false,
+      "checkpoint_sha256": {
+        "nominal": "d7ae0f453fceed41edb9ce5268af8087051eb4c15b9f2f188ef0ccc94d737ab8",
+        "finetuned": "efe249507a6f9c12f00380f457cb1310c972da360718596c775b15bf65df4ed2",
+        "history": "9d3faed89461764f35803be8426f01ac7de633c9bb3d8002538094a05c6284fc"
+      }
+    }
+  },
+  "files": {
+    "logs/chain.log": {
+      "bytes": 16062,
+      "sha256": "81eccf3af585182e07f3a88cff0bfab1e773e82d7e303670675a7954748a175b",
+      "git_sha": "0039cc9f98de68108176ba65fed63ec7cb747d9d"
+    },
+    "logs/screen_run": {
+      "bytes": 65,
+      "sha256": "91055c2ecf3c21a3fb776f4c098f229e9fb47720b3681aff45195bfc11687c45",
+      "git_sha": "708da73ebb43bb8f3a2891254ad18a3eda214331"
+    },
+    "logs/started": {
+      "bytes": 21,
+      "sha256": "c56f3d61e81ec8eb40ec50f9f1863d02837eb81904d2f280b079d488899f4540",
+      "git_sha": "0c2c8e3190929859679cf5bde65c84143ee7a009"
+    },
+    "logs/stop_epoch": {
+      "bytes": 11,
+      "sha256": "33b3203dd4b7703b0ecd10a0621d5debc4cb953150e2dac9324b8a0294d3215e",
+      "git_sha": "5fe5ed8ca079ae4ebbe5f30f5cea33c6e34d4752"
+    },
+    "logs/watchdog.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    "g1_references_20261206T075505Z_128/episodes.csv": {
+      "bytes": 31285,
+      "sha256": "67349571eb4667d63563dc5f592f13658018b1406079293652271eda3807b417",
+      "git_sha": "d542c67d580a4519adce7d88f5d5c03bca9f7bde"
+    },
+    "g1_references_20261206T075505Z_128/manifest.json": {
+      "bytes": 5230,
+      "sha256": "c5680b84fb512c6e60883962d713d62cdd81407c508ed237ffd4794d5934d2f5",
+      "git_sha": "d3be81a3c2ca041e2c922f423b44d826638436e5"
+    },
+    "g1_references_20261206T075505Z_128/plan.json": {
+      "bytes": 2733,
+      "sha256": "01303e7bdc40ce4c26ff8db0c9ed25650841b4a8e43365d0e978a2e6205ac94e",
+      "git_sha": "eb4912eb366f02ec3b69f72f092da8f4d86e1353"
+    }
+  },
+  "trace_inventory": {
+    "/workspace/decide-runpod/runs/g1_references_20261206T075505Z_128/healthy__finetuned_none__d-1__b0000.npz": {
+      "bytes": 3746934,
+      "sha256": "b61aa419dbd7464474c8cc65648df86a3db919fc0cfa95021c46d44e75b5b8d2"
+    },
+    "/workspace/decide-runpod/runs/g1_references_20261206T075505Z_128/healthy__history_none__d-1__b0000.npz": {
+      "bytes": 3792904,
+      "sha256": "b3d60b62fee005c5511bde0c74cd950d2148a72bc0245311bb02be5747e20eb5"
+    },
+    "/workspace/decide-runpod/runs/g1_references_20261206T075505Z_128/motor_055__finetuned_none__d-1__b0000.npz": {
+      "bytes": 3749161,
+      "sha256": "6309328b5c4aa45cce041c46cd9075333622e181efe45aefe4c39f5fd7fc3c94"
+    },
+    "/workspace/decide-runpod/runs/g1_references_20261206T075505Z_128/motor_055__history_none__d-1__b0000.npz": {
+      "bytes": 3794453,
+      "sha256": "43ced07d9d395e48d34854c69d3a7a69adf3e609438f09f36135defdec01a23e"
+    },
+    "/workspace/decide-runpod/runs/g1_references_20261206T075505Z_128/motor_070__finetuned_none__d-1__b0000.npz": {
+      "bytes": 3749211,
+      "sha256": "2c6a49dd243234d0a2f84bea4168a9d8fb4b3a7ec1a2ee9101918945670f8e18"
+    },
+    "/workspace/decide-runpod/runs/g1_references_20261206T075505Z_128/motor_070__history_none__d-1__b0000.npz": {
+      "bytes": 3794824,
+      "sha256": "4b5117f2e18a3493e7ac7ac405264d13f4aa47375000e71d48b0af50db32b86d"
+    },
+    "/workspace/decide-runpod/runs/g1_references_20261206T075505Z_128/sensor_055__alias_minimax__d-1__b0000.npz": {
+      "bytes": 4071846,
+      "sha256": "d17021ba9f0e964a670a705446c8136046d1c8acd7d9aa7e01fa1231dee6d47b"
+    },
+    "/workspace/decide-runpod/runs/g1_references_20261206T075505Z_128/sensor_055__finetuned_none__d-1__b0000.npz": {
+      "bytes": 3749074,
+      "sha256": "5f5b527d5f9a3ff65f5726999cc4cb1197ab97433618a1e26af245c02a876622"
+    },
+    "/workspace/decide-runpod/runs/g1_references_20261206T075505Z_128/sensor_055__heuristic_gate__d-1__b0000.npz": {
+      "bytes": 3948152,
+      "sha256": "27af80a385ff43f5876799b8b1a7c8adcdbe1319d838c5a6e55f98105bd381dc"
+    },
+    "/workspace/decide-runpod/runs/g1_references_20261206T075505Z_128/sensor_055__history_none__d-1__b0000.npz": {
+      "bytes": 3794621,
+      "sha256": "3a0ad8eea53c90db3eb03278b14297071d1f88940024fe7a8931a1b3c4de286c"
+    },
+    "/workspace/decide-runpod/runs/g1_references_20261206T075505Z_128/sensor_055__oracle__d-1__b0000.npz": {
+      "bytes": 3766639,
+      "sha256": "bd8c47244840fd5d704433644cf6e4fbfdb092b256d2d6740b305a5a83412144"
+    },
+    "/workspace/decide-runpod/runs/g1_references_20261206T075505Z_128/sensor_055__wm_cautious__d-1__b0000.npz": {
+      "bytes": 4108998,
+      "sha256": "81ee892f7d0166e98c1c95845da85d59f708f66730cf30b0fb59836bc5c774f8"
+    },
+    "/workspace/decide-runpod/runs/g1_references_20261206T075505Z_128/sensor_070__finetuned_none__d-1__b0000.npz": {
+      "bytes": 3748737,
+      "sha256": "097899bea19d612d13090a2f090b630f2fcdead5c4ce5b845484ea5d38d713b5"
+    },
+    "/workspace/decide-runpod/runs/g1_references_20261206T075505Z_128/sensor_070__history_none__d-1__b0000.npz": {
+      "bytes": 3794507,
+      "sha256": "b4c8ccb1467b84d63f591bc41ce422ccb98e84f1eb4dfdbd378bd86405968d2b"
+    }
+  },
+  "trace_location": "persistent /workspace; NPZ not copied to GitHub"
+}
