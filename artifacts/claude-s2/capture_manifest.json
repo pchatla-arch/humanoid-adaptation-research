@@ -1,11 +1,79 @@
 {
   "capture": "incremental raw snapshot; some training stages may still be in progress; published final checkpoint must be matched to the training manifest and validation before scientific use",
   "source_repository": "pchatla-arch/anticipatory-balance",
-  "source_checkout_at_snapshot": "1191f449ce34dda51e6476b193aa37b674081356",
+  "source_checkout_at_snapshot": "152ca8849e638234fbea493ce7a6c9d7c1e671d3",
   "pod": "aieuza0vb38x2u",
   "kind": "s2",
-  "captured_utc": "2026-12-06T07:36:05.830904+00:00",
+  "captured_utc": "2026-12-06T07:36:53.829287+00:00",
   "files": {
+    "checkpoints/finetune_dr_055_s2/000021790720/_CHECKPOINT_METADATA": {
+      "bytes": 258,
+      "sha256": "75a884f6475fa39263538923db6e4e22b02335066030e3823c4efd85b2be652d"
+    },
+    "checkpoints/finetune_dr_055_s2/000021790720/_METADATA": {
+      "bytes": 6948,
+      "sha256": "804abe596189323a9700c1e70afbd2b1c176d676b5ee5c0bf298e04531024dc9"
+    },
+    "checkpoints/finetune_dr_055_s2/000021790720/_sharding": {
+      "bytes": 5483,
+      "sha256": "8a688a5186a0fe6186b1fa973c3a3ec38b2c29d17a8c5ceebf8e0f52a00a3ccc"
+    },
+    "checkpoints/finetune_dr_055_s2/000021790720/array_metadatas/process_0": {
+      "bytes": 3243,
+      "sha256": "5364713e55d60759132b4f304aa90d64865cb1d785a05b43ffc92c84a47afdb6"
+    },
+    "checkpoints/finetune_dr_055_s2/000021790720/commit_success.txt": {
+      "bytes": 145,
+      "sha256": "2e7cfae2ac947d5dff16c59dd500f34e0243eec2ece50c61a49318669609a7a4"
+    },
+    "checkpoints/finetune_dr_055_s2/000021790720/d/1992ba6985fb6826c8955cf5bc82100f": {
+      "bytes": 7764,
+      "sha256": "2610c2833872346cecbea636b2eab1b8a6aca8cdb095c9a3a61438b7189edb0e"
+    },
+    "checkpoints/finetune_dr_055_s2/000021790720/manifest.ocdbt": {
+      "bytes": 115,
+      "sha256": "fbe9a74fd3c34cc686cea49922b1188072450375a45e4ca9ee0b0ece6f8bde96"
+    },
+    "checkpoints/finetune_dr_055_s2/000021790720/ocdbt.process_0/d/1c0f7c0e5ef005a03b361f9a7d393df5": {
+      "bytes": 488,
+      "sha256": "a7fbfd4342f44cf4c3f86498f2ab9710a4d253ae8cc9a4d028f6e7b61e24467d"
+    },
+    "checkpoints/finetune_dr_055_s2/000021790720/ocdbt.process_0/d/3264a159a8d9ecb2e002b28ad2ca6607": {
+      "bytes": 129934,
+      "sha256": "0ab1a0353bb181cdcffd1bde30a961d5dc1b1efd870d9f21c30271a5ccf6154c"
+    },
+    "checkpoints/finetune_dr_055_s2/000021790720/ocdbt.process_0/d/53b6ec7d9101c7b371a132f96e9aa80d": {
+      "bytes": 1738202,
+      "sha256": "b863bbaf024c5c61de567a1f8b14edbdfd8c024110ded5cb89cccdf229c602b9"
+    },
+    "checkpoints/finetune_dr_055_s2/000021790720/ocdbt.process_0/d/755299d4f8158aa6aa23798728ce843c": {
+      "bytes": 1482,
+      "sha256": "377aa820cc59686475a76d1488bdfdd7a23cc19db0da05e942bfdc8cbbb5c608"
+    },
+    "checkpoints/finetune_dr_055_s2/000021790720/ocdbt.process_0/d/c13c0a101215c97ec374a5c22008189a": {
+      "bytes": 181,
+      "sha256": "ce63c6c2363aa04a2eb32b6ea55b1a6ff311e28b149612792c7a31c4b1f2f00a"
+    },
+    "checkpoints/finetune_dr_055_s2/000021790720/ocdbt.process_0/d/c7256dd9bb361a1861bcf1aeab9de81f": {
+      "bytes": 984,
+      "sha256": "758d8be32be61b080d9bd065b44e2743488f4110873700b4b3d491982b207112"
+    },
+    "checkpoints/finetune_dr_055_s2/000021790720/ocdbt.process_0/manifest.ocdbt": {
+      "bytes": 339,
+      "sha256": "1711e0b4170b14af75f82987e822e9924dd96d3e225fa82eb7b64c0221027d9a"
+    },
+    "checkpoints/finetune_dr_055_s2/000021790720/ppo_network_config.json": {
+      "bytes": 874,
+      "sha256": "65bb111937d827d19869076926c8c088e9ad24fec2ac3d2b61ba1fbd8dae8bf4"
+    },
+    "checkpoints/finetune_dr_055_s2/finetune_dr_055_s2_train.txt": {
+      "bytes": 11620,
+      "sha256": "f02f620765829a0d006de6470979f66b2b594c86045973c484b762818b12cfb8"
+    },
+    "checkpoints/finetune_dr_055_s2/manifest.json": {
+      "bytes": 640,
+      "sha256": "eaaf7a84c36bfcc344e71edf149d273bb5b23529fa4ed5cb5b3c977ba22fa542"
+    },
     "checkpoints/finetune_dr_070_s2/000021790720/_CHECKPOINT_METADATA": {
       "bytes": 258,
       "sha256": "230ee2cda1faca74746ea36f1422ebdc2194bcd089a57f55e3d733f59e1e37eb"
@@ -202,17 +270,77 @@
       "bytes": 874,
       "sha256": "65bb111937d827d19869076926c8c088e9ad24fec2ac3d2b61ba1fbd8dae8bf4"
     },
+    "logs/finetune_dr_055_s2/G1ActuatorDR-20261206-072731/checkpoints/000021790720/_CHECKPOINT_METADATA": {
+      "bytes": 258,
+      "sha256": "75a884f6475fa39263538923db6e4e22b02335066030e3823c4efd85b2be652d"
+    },
+    "logs/finetune_dr_055_s2/G1ActuatorDR-20261206-072731/checkpoints/000021790720/_METADATA": {
+      "bytes": 6948,
+      "sha256": "804abe596189323a9700c1e70afbd2b1c176d676b5ee5c0bf298e04531024dc9"
+    },
+    "logs/finetune_dr_055_s2/G1ActuatorDR-20261206-072731/checkpoints/000021790720/_sharding": {
+      "bytes": 5483,
+      "sha256": "8a688a5186a0fe6186b1fa973c3a3ec38b2c29d17a8c5ceebf8e0f52a00a3ccc"
+    },
+    "logs/finetune_dr_055_s2/G1ActuatorDR-20261206-072731/checkpoints/000021790720/array_metadatas/process_0": {
+      "bytes": 3243,
+      "sha256": "5364713e55d60759132b4f304aa90d64865cb1d785a05b43ffc92c84a47afdb6"
+    },
+    "logs/finetune_dr_055_s2/G1ActuatorDR-20261206-072731/checkpoints/000021790720/commit_success.txt": {
+      "bytes": 145,
+      "sha256": "2e7cfae2ac947d5dff16c59dd500f34e0243eec2ece50c61a49318669609a7a4"
+    },
+    "logs/finetune_dr_055_s2/G1ActuatorDR-20261206-072731/checkpoints/000021790720/d/1992ba6985fb6826c8955cf5bc82100f": {
+      "bytes": 7764,
+      "sha256": "2610c2833872346cecbea636b2eab1b8a6aca8cdb095c9a3a61438b7189edb0e"
+    },
+    "logs/finetune_dr_055_s2/G1ActuatorDR-20261206-072731/checkpoints/000021790720/manifest.ocdbt": {
+      "bytes": 115,
+      "sha256": "fbe9a74fd3c34cc686cea49922b1188072450375a45e4ca9ee0b0ece6f8bde96"
+    },
+    "logs/finetune_dr_055_s2/G1ActuatorDR-20261206-072731/checkpoints/000021790720/ocdbt.process_0/d/1c0f7c0e5ef005a03b361f9a7d393df5": {
+      "bytes": 488,
+      "sha256": "a7fbfd4342f44cf4c3f86498f2ab9710a4d253ae8cc9a4d028f6e7b61e24467d"
+    },
+    "logs/finetune_dr_055_s2/G1ActuatorDR-20261206-072731/checkpoints/000021790720/ocdbt.process_0/d/3264a159a8d9ecb2e002b28ad2ca6607": {
+      "bytes": 129934,
+      "sha256": "0ab1a0353bb181cdcffd1bde30a961d5dc1b1efd870d9f21c30271a5ccf6154c"
+    },
+    "logs/finetune_dr_055_s2/G1ActuatorDR-20261206-072731/checkpoints/000021790720/ocdbt.process_0/d/53b6ec7d9101c7b371a132f96e9aa80d": {
+      "bytes": 1738202,
+      "sha256": "b863bbaf024c5c61de567a1f8b14edbdfd8c024110ded5cb89cccdf229c602b9"
+    },
+    "logs/finetune_dr_055_s2/G1ActuatorDR-20261206-072731/checkpoints/000021790720/ocdbt.process_0/d/755299d4f8158aa6aa23798728ce843c": {
+      "bytes": 1482,
+      "sha256": "377aa820cc59686475a76d1488bdfdd7a23cc19db0da05e942bfdc8cbbb5c608"
+    },
+    "logs/finetune_dr_055_s2/G1ActuatorDR-20261206-072731/checkpoints/000021790720/ocdbt.process_0/d/c13c0a101215c97ec374a5c22008189a": {
+      "bytes": 181,
+      "sha256": "ce63c6c2363aa04a2eb32b6ea55b1a6ff311e28b149612792c7a31c4b1f2f00a"
+    },
+    "logs/finetune_dr_055_s2/G1ActuatorDR-20261206-072731/checkpoints/000021790720/ocdbt.process_0/d/c7256dd9bb361a1861bcf1aeab9de81f": {
+      "bytes": 984,
+      "sha256": "758d8be32be61b080d9bd065b44e2743488f4110873700b4b3d491982b207112"
+    },
+    "logs/finetune_dr_055_s2/G1ActuatorDR-20261206-072731/checkpoints/000021790720/ocdbt.process_0/manifest.ocdbt": {
+      "bytes": 339,
+      "sha256": "1711e0b4170b14af75f82987e822e9924dd96d3e225fa82eb7b64c0221027d9a"
+    },
+    "logs/finetune_dr_055_s2/G1ActuatorDR-20261206-072731/checkpoints/000021790720/ppo_network_config.json": {
+      "bytes": 874,
+      "sha256": "65bb111937d827d19869076926c8c088e9ad24fec2ac3d2b61ba1fbd8dae8bf4"
+    },
     "logs/finetune_dr_055_s2/G1ActuatorDR-20261206-072731/events.out.tfevents.1796542051.4f9abcbff991": {
-      "bytes": 93446,
-      "sha256": "73f0eed570b05ae4b1a1d09a97aff4e74f4327fa8587a3019f36311014250222"
+      "bytes": 104734,
+      "sha256": "ee889aa9232c208de5cd927bae63e764187ac35c857fe9c343e3406a799bbe42"
     },
     "logs/finetune_dr_055_s2/manifest.json": {
       "bytes": 640,
       "sha256": "eaaf7a84c36bfcc344e71edf149d273bb5b23529fa4ed5cb5b3c977ba22fa542"
     },
     "logs/finetune_dr_055_s2_train.txt": {
-      "bytes": 8995,
-      "sha256": "c9c1a5adddac02c8587f67ac724d339247e2d055b14a3be0bee9a61f7c7c4f80"
+      "bytes": 11620,
+      "sha256": "f02f620765829a0d006de6470979f66b2b594c86045973c484b762818b12cfb8"
     },
     "logs/finetune_dr_070_s2/G1ActuatorDR-20261206-071805/checkpoints/000021790720/_CHECKPOINT_METADATA": {
       "bytes": 258,

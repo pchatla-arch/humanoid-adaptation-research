@@ -220,3 +220,41 @@ Module _next_time_builder__locals___next_time_d06efcdc d06efcd load on device 'c
 17203200: reward=6.664
 18350080: reward=6.273
 19496960: reward=5.660
+20643840: reward=5.843
+21790720: reward=6.269
+Done training.
+Time to JIT compile: 75.14200682588853
+Time to train: 468.40922083402984
+Starting inference...
+Traceback (most recent call last):
+  File "/workspace/mujoco_playground/rss2025/.venv/lib/python3.12/site-packages/warp/_src/jax/ffi.py", line 1103, in ffi_callback
+    self.func(*arg_list)
+  File "/workspace/mujoco_playground/rss2025/.venv/lib/python3.12/site-packages/mujoco/mjx/warp/ffi.py", line 173, in func_wrapper
+    return func(*unflat_args, *output_buffers, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/mujoco_playground/rss2025/.venv/lib/python3.12/site-packages/mujoco/mjx/warp/ffi.py", line 250, in wrapper
+    return func(*args)
+           ^^^^^^^^^^^
+  File "/workspace/mujoco_playground/rss2025/.venv/lib/python3.12/site-packages/mujoco/mjx/warp/forward.py", line 1352, in _forward_shim
+    mjwarp.forward(_m, _d)
+  File "/workspace/mujoco_playground/rss2025/.venv/lib/python3.12/site-packages/mujoco/mjx/third_party/mujoco_warp/_src/warp_util.py", line 123, in wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/mujoco_playground/rss2025/.venv/lib/python3.12/site-packages/mujoco/mjx/third_party/mujoco_warp/_src/forward.py", line 2076, in forward
+    solver.solve(m, d)
+  File "/workspace/mujoco_playground/rss2025/.venv/lib/python3.12/site-packages/mujoco/mjx/third_party/mujoco_warp/_src/warp_util.py", line 123, in wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/mujoco_playground/rss2025/.venv/lib/python3.12/site-packages/mujoco/mjx/third_party/mujoco_warp/_src/solver.py", line 3936, in solve
+    _solve(m, d, ctx)
+  File "/workspace/mujoco_playground/rss2025/.venv/lib/python3.12/site-packages/mujoco/mjx/third_party/mujoco_warp/_src/solver.py", line 3976, in _solve
+    _update_gradient(m, d, ctx, compact=compact)
+  File "/workspace/mujoco_playground/rss2025/.venv/lib/python3.12/site-packages/mujoco/mjx/third_party/mujoco_warp/_src/solver.py", line 3318, in _update_gradient
+    groups_per_world = _jtdaj_groups_per_world(d.nworld, d.njmax)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/mujoco_playground/rss2025/.venv/lib/python3.12/site-packages/mujoco/mjx/third_party/mujoco_warp/_src/solver.py", line 3268, in _jtdaj_groups_per_world
+    return max(1, min(njmax, _JTDAJ_OVERSUBSCRIBE_WAVES * device_warps // nworld))
+                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^~~~~~~~
+ZeroDivisionError: integer division or modulo by zero
+
+FPS for rendering: 25.0
