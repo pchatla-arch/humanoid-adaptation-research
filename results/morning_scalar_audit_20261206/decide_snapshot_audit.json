@@ -1,0 +1,740 @@
+{
+  "validation": "Complete cells only. CSV schema, registered cells, exact IDs, metadata, gain/sensor family, policy and action, finite capped loss, termination flag, correction/slew checked; no independent NPZ replay. Shard manifest comparison excludes protocol/runner/research/max_minutes/cell list and status; same-seed comparisons provisional. No final data or independent PPO-training-seed claim.",
+  "sources": [
+    {
+      "kind": "61050",
+      "ref": "595eb7d7a3cc22fcbdfdacf391a06758ad77e150",
+      "blob": "c30b6f67d562ae5b59ad35377f613fc49d59101d",
+      "rows": 328,
+      "cells": 41,
+      "maxCorrection": 0.20000000298023224,
+      "maxSlew": 2.000000238418579
+    },
+    {
+      "kind": "62050",
+      "ref": "0d1eb0eeb3bb5bfcc3138c29263d6e2a5ccd7d8b",
+      "blob": "5a3a0b36a470004531a7eccf3b2d99016a1b784d",
+      "rows": 192,
+      "cells": 24,
+      "maxCorrection": 0.20000000298023224,
+      "maxSlew": 2.000000238418579
+    },
+    {
+      "kind": "61050-references",
+      "ref": "f560940ef1c00a068cad58907011cb58fd7cf29a",
+      "blob": "d542c67d580a4519adce7d88f5d5c03bca9f7bde",
+      "rows": 112,
+      "cells": 14,
+      "maxCorrection": 0.20000000298023224,
+      "maxSlew": 2.000000238418579
+    }
+  ],
+  "shardManifestMismatch": [],
+  "shardExtraFields": [],
+  "pairedMetaMatch": true,
+  "duplicateKeys": [],
+  "perAct": [
+    {
+      "action": "w075",
+      "loss": 0.030125642847269773,
+      "falls": 0
+    },
+    {
+      "action": "w100",
+      "loss": 0.031090930849313737,
+      "falls": 0
+    },
+    {
+      "action": "w050",
+      "loss": 0.032150413189083335,
+      "falls": 0
+    },
+    {
+      "action": "w025",
+      "loss": 0.08031318606808782,
+      "falls": 0
+    },
+    {
+      "action": "derate50",
+      "loss": 0.49474274516105654,
+      "falls": 8
+    },
+    {
+      "action": "w000",
+      "loss": 0.5174391910433769,
+      "falls": 8
+    },
+    {
+      "action": "stop",
+      "loss": 0.5341623347252608,
+      "falls": 9
+    }
+  ],
+  "headroom": 0.0011155775282531977,
+  "relative": 0.037030828982104205,
+  "perFam": [
+    {
+      "family": "healthy",
+      "fixed": {
+        "kind": "61050",
+        "seed": 61050,
+        "key": "healthy|w075|0",
+        "n": 8,
+        "loss": 0.026730530662462115,
+        "falls": 0,
+        "offset": 0.04511475749313831
+      },
+      "best": {
+        "kind": "61050",
+        "seed": 61050,
+        "key": "healthy|w000|0",
+        "n": 8,
+        "loss": 0.026357664028182626,
+        "falls": 0,
+        "offset": 0
+      },
+      "paired": {
+        "n": 8,
+        "mean": 0.0003728666342794895,
+        "min": -0.00026726163923740387,
+        "max": 0.001148611307144165,
+        "firstFalls": 0,
+        "secondFalls": 0
+      },
+      "ppo": [
+        {
+          "kind": "61050-references",
+          "seed": 61050,
+          "key": "healthy|history_none|-1",
+          "n": 8,
+          "loss": 0.030700875679031014,
+          "falls": 0,
+          "offset": 0,
+          "fixedMinusRef": {
+            "n": 8,
+            "mean": -0.003970345016568899,
+            "min": -0.010469980537891388,
+            "max": 0.0013681501150131226,
+            "firstFalls": 0,
+            "secondFalls": 0
+          }
+        },
+        {
+          "kind": "61050-references",
+          "seed": 61050,
+          "key": "healthy|finetuned_none|-1",
+          "n": 8,
+          "loss": 0.030123696895316243,
+          "falls": 0,
+          "offset": 0,
+          "fixedMinusRef": {
+            "n": 8,
+            "mean": -0.003393166232854128,
+            "min": -0.009280223399400711,
+            "max": 0.0017433743923902512,
+            "firstFalls": 0,
+            "secondFalls": 0
+          }
+        }
+      ],
+      "availableCausal": [
+        {
+          "kind": "61050",
+          "seed": 61050,
+          "key": "healthy|estimated_inverse|-1",
+          "n": 8,
+          "loss": 0.02631364669650793,
+          "falls": 0,
+          "offset": 0.07973764277994633
+        },
+        {
+          "kind": "61050",
+          "seed": 61050,
+          "key": "healthy|heuristic_gate|-1",
+          "n": 8,
+          "loss": 0.02661612955853343,
+          "falls": 0,
+          "offset": 0.000522955902852118
+        },
+        {
+          "kind": "61050",
+          "seed": 61050,
+          "key": "healthy|alias_minimax|-1",
+          "n": 8,
+          "loss": 0.026364647317677736,
+          "falls": 0,
+          "offset": 0.017932828050106764
+        },
+        {
+          "kind": "61050",
+          "seed": 61050,
+          "key": "healthy|wm_cautious|-1",
+          "n": 8,
+          "loss": 0.026359957875683904,
+          "falls": 0,
+          "offset": 0.012700887862592936
+        },
+        {
+          "kind": "61050",
+          "seed": 61050,
+          "key": "healthy|oracle|-1",
+          "n": 8,
+          "loss": 0.02617966616526246,
+          "falls": 0,
+          "offset": 0
+        }
+      ]
+    },
+    {
+      "family": "motor_070",
+      "fixed": {
+        "kind": "61050",
+        "seed": 61050,
+        "key": "motor_070|w075|0",
+        "n": 8,
+        "loss": 0.030569742433726788,
+        "falls": 0,
+        "offset": 0
+      },
+      "best": {
+        "kind": "61050",
+        "seed": 61050,
+        "key": "motor_070|w075|0",
+        "n": 8,
+        "loss": 0.030569742433726788,
+        "falls": 0,
+        "offset": 0
+      },
+      "paired": {
+        "n": 8,
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "firstFalls": 0,
+        "secondFalls": 0
+      },
+      "ppo": [
+        {
+          "kind": "61050-references",
+          "seed": 61050,
+          "key": "motor_070|history_none|-1",
+          "n": 8,
+          "loss": 0.04060422210022807,
+          "falls": 0,
+          "offset": 0,
+          "fixedMinusRef": {
+            "n": 8,
+            "mean": -0.010034479666501284,
+            "min": -0.03256627917289734,
+            "max": 0.004492025822401047,
+            "firstFalls": 0,
+            "secondFalls": 0
+          }
+        },
+        {
+          "kind": "61050-references",
+          "seed": 61050,
+          "key": "motor_070|finetuned_none|-1",
+          "n": 8,
+          "loss": 0.0314372640568763,
+          "falls": 0,
+          "offset": 0,
+          "fixedMinusRef": {
+            "n": 8,
+            "mean": -0.0008675216231495142,
+            "min": -0.02138383686542511,
+            "max": 0.01057485118508339,
+            "firstFalls": 0,
+            "secondFalls": 0
+          }
+        }
+      ],
+      "availableCausal": []
+    },
+    {
+      "family": "sensor_070",
+      "fixed": {
+        "kind": "61050",
+        "seed": 61050,
+        "key": "sensor_070|w075|0",
+        "n": 8,
+        "loss": 0.025783702731132507,
+        "falls": 0,
+        "offset": 0.07040548883378506
+      },
+      "best": {
+        "kind": "61050",
+        "seed": 61050,
+        "key": "sensor_070|w050|0",
+        "n": 8,
+        "loss": 0.025023503229022026,
+        "falls": 0,
+        "offset": 0.05455001164227724
+      },
+      "paired": {
+        "n": 8,
+        "mean": 0.0007601995021104813,
+        "min": -0.0005551446229219437,
+        "max": 0.00266311876475811,
+        "firstFalls": 0,
+        "secondFalls": 0
+      },
+      "ppo": [
+        {
+          "kind": "61050-references",
+          "seed": 61050,
+          "key": "sensor_070|history_none|-1",
+          "n": 8,
+          "loss": 0.030072269961237907,
+          "falls": 0,
+          "offset": 0,
+          "fixedMinusRef": {
+            "n": 8,
+            "mean": -0.0042885672301054,
+            "min": -0.014718201011419296,
+            "max": 0.0011828076094388962,
+            "firstFalls": 0,
+            "secondFalls": 0
+          }
+        },
+        {
+          "kind": "61050-references",
+          "seed": 61050,
+          "key": "sensor_070|finetuned_none|-1",
+          "n": 8,
+          "loss": 0.03016399429179728,
+          "falls": 0,
+          "offset": 0,
+          "fixedMinusRef": {
+            "n": 8,
+            "mean": -0.004380291560664773,
+            "min": -0.014572151005268097,
+            "max": 0.001145271584391594,
+            "firstFalls": 0,
+            "secondFalls": 0
+          }
+        }
+      ],
+      "availableCausal": []
+    },
+    {
+      "family": "motor_055",
+      "fixed": {
+        "kind": "61050",
+        "seed": 61050,
+        "key": "motor_055|w075|0",
+        "n": 8,
+        "loss": 0.03776302724145353,
+        "falls": 0,
+        "offset": 0
+      },
+      "best": {
+        "kind": "61050",
+        "seed": 61050,
+        "key": "motor_055|w075|0",
+        "n": 8,
+        "loss": 0.03776302724145353,
+        "falls": 0,
+        "offset": 0
+      },
+      "paired": {
+        "n": 8,
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "firstFalls": 0,
+        "secondFalls": 0
+      },
+      "ppo": [
+        {
+          "kind": "61050-references",
+          "seed": 61050,
+          "key": "motor_055|history_none|-1",
+          "n": 8,
+          "loss": 0.06697297282516956,
+          "falls": 0,
+          "offset": 0,
+          "fixedMinusRef": {
+            "n": 8,
+            "mean": -0.029209945583716035,
+            "min": -0.04866188392043114,
+            "max": -0.008239520713686943,
+            "firstFalls": 0,
+            "secondFalls": 0
+          }
+        },
+        {
+          "kind": "61050-references",
+          "seed": 61050,
+          "key": "motor_055|finetuned_none|-1",
+          "n": 8,
+          "loss": 0.039605684811249375,
+          "falls": 0,
+          "offset": 0,
+          "fixedMinusRef": {
+            "n": 8,
+            "mean": -0.001842657569795847,
+            "min": -0.02675032615661621,
+            "max": 0.019655417650938034,
+            "firstFalls": 0,
+            "secondFalls": 0
+          }
+        }
+      ],
+      "availableCausal": []
+    },
+    {
+      "family": "sensor_055",
+      "fixed": {
+        "kind": "61050",
+        "seed": 61050,
+        "key": "sensor_055|w075|0",
+        "n": 8,
+        "loss": 0.02978121116757393,
+        "falls": 0,
+        "offset": 0.09550547040998936
+      },
+      "best": {
+        "kind": "61050",
+        "seed": 61050,
+        "key": "sensor_055|w025|0",
+        "n": 8,
+        "loss": 0.02533638966269791,
+        "falls": 0,
+        "offset": 0.04778750753030181
+      },
+      "paired": {
+        "n": 8,
+        "mean": 0.004444821504876018,
+        "min": 0.00016530975699424744,
+        "max": 0.012620974332094193,
+        "firstFalls": 0,
+        "secondFalls": 0
+      },
+      "ppo": [
+        {
+          "kind": "61050-references",
+          "seed": 61050,
+          "key": "sensor_055|history_none|-1",
+          "n": 8,
+          "loss": 0.030574887758120894,
+          "falls": 0,
+          "offset": 0,
+          "fixedMinusRef": {
+            "n": 8,
+            "mean": -0.0007936765905469656,
+            "min": -0.01222635991871357,
+            "max": 0.010813761502504349,
+            "firstFalls": 0,
+            "secondFalls": 0
+          }
+        },
+        {
+          "kind": "61050-references",
+          "seed": 61050,
+          "key": "sensor_055|finetuned_none|-1",
+          "n": 8,
+          "loss": 0.030132172163575888,
+          "falls": 0,
+          "offset": 0,
+          "fixedMinusRef": {
+            "n": 8,
+            "mean": -0.00035096099600195885,
+            "min": -0.01559860073029995,
+            "max": 0.010433435440063477,
+            "firstFalls": 0,
+            "secondFalls": 0
+          }
+        }
+      ],
+      "availableCausal": [
+        {
+          "kind": "61050-references",
+          "seed": 61050,
+          "key": "sensor_055|oracle|-1",
+          "n": 8,
+          "loss": 0.026342194760218263,
+          "falls": 0,
+          "offset": 0
+        },
+        {
+          "kind": "61050-references",
+          "seed": 61050,
+          "key": "sensor_055|wm_cautious|-1",
+          "n": 8,
+          "loss": 0.03476086771115661,
+          "falls": 0,
+          "offset": 0.10295823868364096
+        },
+        {
+          "kind": "61050-references",
+          "seed": 61050,
+          "key": "sensor_055|alias_minimax|-1",
+          "n": 8,
+          "loss": 0.0254214268643409,
+          "falls": 0,
+          "offset": 0.06394247338175774
+        },
+        {
+          "kind": "61050-references",
+          "seed": 61050,
+          "key": "sensor_055|heuristic_gate|-1",
+          "n": 8,
+          "loss": 0.029011642327532172,
+          "falls": 0,
+          "offset": 0.04819613415747881
+        }
+      ]
+    }
+  ],
+  "wrongAction": [
+    {
+      "motor": "motor_070",
+      "choice": "w075",
+      "sensor": "sensor_070",
+      "wrongMinusNone": {
+        "n": 8,
+        "mean": -0.0006159872282296419,
+        "min": -0.0035273507237434387,
+        "max": 0.002108335494995117,
+        "firstFalls": 0,
+        "secondFalls": 0
+      }
+    },
+    {
+      "motor": "motor_055",
+      "choice": "w075",
+      "sensor": "sensor_055",
+      "wrongMinusNone": {
+        "n": 8,
+        "mean": 0.003451933618634939,
+        "min": -0.003704419359564781,
+        "max": 0.013568989932537079,
+        "firstFalls": 0,
+        "secondFalls": 0
+      }
+    }
+  ],
+  "secondSeed": {
+    "rows": 192,
+    "cells": 24,
+    "summary": [
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "healthy|w000|0",
+        "n": 8,
+        "loss": 0.024044081568717957,
+        "falls": 0,
+        "offset": 0
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "healthy|w025|0",
+        "n": 8,
+        "loss": 0.024146797601133585,
+        "falls": 0,
+        "offset": 0.024422770366072655
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "healthy|w050|0",
+        "n": 8,
+        "loss": 0.024167834315449,
+        "falls": 0,
+        "offset": 0.0359019860625267
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "healthy|w075|0",
+        "n": 8,
+        "loss": 0.024374583503231406,
+        "falls": 0,
+        "offset": 0.04387347213923931
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "healthy|w100|0",
+        "n": 8,
+        "loss": 0.024194521130993962,
+        "falls": 0,
+        "offset": 0.04926283238455653
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "healthy|derate50|0",
+        "n": 8,
+        "loss": 0.039388025645166636,
+        "falls": 0,
+        "offset": 0
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "healthy|stop|0",
+        "n": 8,
+        "loss": 0.06605882383883,
+        "falls": 0,
+        "offset": 0
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "motor_070|w000|0",
+        "n": 8,
+        "loss": 0.04707691911607981,
+        "falls": 0,
+        "offset": 0
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "motor_070|w025|0",
+        "n": 8,
+        "loss": 0.031979927560314536,
+        "falls": 0,
+        "offset": 0
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "motor_070|w050|0",
+        "n": 8,
+        "loss": 0.02869286946952343,
+        "falls": 0,
+        "offset": 0
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "motor_070|w075|0",
+        "n": 8,
+        "loss": 0.026974134612828493,
+        "falls": 0,
+        "offset": 0
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "motor_070|w100|0",
+        "n": 8,
+        "loss": 0.02719512488692999,
+        "falls": 0,
+        "offset": 0
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "motor_070|derate50|0",
+        "n": 8,
+        "loss": 0.057581301778554916,
+        "falls": 0,
+        "offset": 0
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "motor_070|stop|0",
+        "n": 8,
+        "loss": 0.06417405628599226,
+        "falls": 0,
+        "offset": 0
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "sensor_070|w000|0",
+        "n": 8,
+        "loss": 0.024215531069785357,
+        "falls": 0,
+        "offset": 0
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "sensor_070|w025|0",
+        "n": 8,
+        "loss": 0.024556482443585992,
+        "falls": 0,
+        "offset": 0.034008689457550645
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "sensor_070|w050|0",
+        "n": 8,
+        "loss": 0.025338629726320505,
+        "falls": 0,
+        "offset": 0.05471161287277937
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "sensor_070|w075|0",
+        "n": 8,
+        "loss": 0.02501629409380257,
+        "falls": 0,
+        "offset": 0.07065978739410639
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "sensor_070|w100|0",
+        "n": 8,
+        "loss": 0.025600955355912447,
+        "falls": 0,
+        "offset": 0.08393896650522947
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "sensor_070|derate50|0",
+        "n": 8,
+        "loss": 0.03928582603111863,
+        "falls": 0,
+        "offset": 0
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "sensor_070|stop|0",
+        "n": 8,
+        "loss": 0.06595015898346901,
+        "falls": 0,
+        "offset": 0
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "motor_055|w000|0",
+        "n": 8,
+        "loss": 2.3931947350502014,
+        "falls": 8,
+        "offset": 0
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "motor_055|w025|0",
+        "n": 8,
+        "loss": 0.1902283919043839,
+        "falls": 1,
+        "offset": 0
+      },
+      {
+        "kind": "62050",
+        "seed": 62050,
+        "key": "motor_055|w050|0",
+        "n": 8,
+        "loss": 0.04063220135867596,
+        "falls": 0,
+        "offset": 0
+      }
+    ]
+  }
+}
