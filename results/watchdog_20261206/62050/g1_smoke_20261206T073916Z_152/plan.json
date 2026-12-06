@@ -1,0 +1,85 @@
+{
+  "stage": "smoke",
+  "cells": 15,
+  "episodes": 30,
+  "seed": 62050,
+  "upstream_pin": "012c30810c4a5d4d062327b96c2cbea06c0a1410",
+  "output": "/workspace/decide-runpod/runs/g1_smoke_20261206T073916Z_152",
+  "cell_list": [
+    [
+      "healthy",
+      "none",
+      -1
+    ],
+    [
+      "healthy",
+      "w000",
+      0
+    ],
+    [
+      "healthy",
+      "w100",
+      0
+    ],
+    [
+      "healthy",
+      "derate50",
+      0
+    ],
+    [
+      "healthy",
+      "w100",
+      5
+    ],
+    [
+      "motor_055",
+      "none",
+      -1
+    ],
+    [
+      "motor_055",
+      "w000",
+      0
+    ],
+    [
+      "motor_055",
+      "w100",
+      0
+    ],
+    [
+      "motor_055",
+      "derate50",
+      0
+    ],
+    [
+      "motor_055",
+      "w100",
+      5
+    ],
+    [
+      "sensor_055",
+      "none",
+      -1
+    ],
+    [
+      "sensor_055",
+      "w000",
+      0
+    ],
+    [
+      "sensor_055",
+      "w100",
+      0
+    ],
+    [
+      "sensor_055",
+      "derate50",
+      0
+    ],
+    [
+      "sensor_055",
+      "w100",
+      5
+    ]
+  ]
+}

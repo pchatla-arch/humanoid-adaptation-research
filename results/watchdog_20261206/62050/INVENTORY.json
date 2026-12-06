@@ -1,0 +1,318 @@
+{
+  "captured_utc": "2026-12-06T08:17:25.537273+00:00",
+  "pod": "mwxat1sfoav4jd",
+  "stage": "interim; screen incomplete unless explicit completion marker",
+  "runinfo": {
+    "g1_screen_20261206T075235Z_2915": {
+      "stage": "screen",
+      "planned_cells": 75,
+      "planned_rows": 600,
+      "captured_rows": 192,
+      "cell_sizes": {
+        "8": 24
+      },
+      "complete_unique_cells": 24,
+      "completion_marker": false,
+      "checkpoint_sha256": {
+        "nominal": "d7ae0f453fceed41edb9ce5268af8087051eb4c15b9f2f188ef0ccc94d737ab8",
+        "finetuned": "efe249507a6f9c12f00380f457cb1310c972da360718596c775b15bf65df4ed2",
+        "history": "9d3faed89461764f35803be8426f01ac7de633c9bb3d8002538094a05c6284fc"
+      }
+    },
+    "g1_smoke_20261206T073916Z_152": {
+      "stage": "smoke",
+      "planned_cells": 15,
+      "planned_rows": 30,
+      "captured_rows": 30,
+      "cell_sizes": {
+        "2": 15
+      },
+      "complete_unique_cells": 15,
+      "completion_marker": true,
+      "checkpoint_sha256": {
+        "nominal": "d7ae0f453fceed41edb9ce5268af8087051eb4c15b9f2f188ef0ccc94d737ab8"
+      }
+    }
+  },
+  "files": {
+    "logs/chain.log": {
+      "bytes": 20817,
+      "sha256": "295a2b26706c21bdacd359ed26d526bca60d88a0f607c6564676f07d512dd338",
+      "git_sha": "5b369846f6d9b6a63b20af9cd27ad9010e617cb2"
+    },
+    "logs/protocol.txt": {
+      "bytes": 860,
+      "sha256": "544370f7273a1ac9621e63ffe59817d6d42491f691154748b8abe806d8d20afe",
+      "git_sha": "65e685f1d3cc4717253e9b8a9a02620fa7daa4f9"
+    },
+    "logs/smoke_run": {
+      "bytes": 60,
+      "sha256": "7eba9077e83f29831070cc6fa297f3b77047a0d0b978b029e2a8f583c28c5270",
+      "git_sha": "ea187de92401850c66f338af14d5087ba2ba664a"
+    },
+    "logs/started": {
+      "bytes": 21,
+      "sha256": "78946d4dae71f3511efe7d355a8b0e153774f6a7d8d6dc26a98114af270a79bf",
+      "git_sha": "d4475275cdd7a13194f1f2e5db7c64dce268d1e3"
+    },
+    "logs/stop_epoch": {
+      "bytes": 11,
+      "sha256": "33b3203dd4b7703b0ecd10a0621d5debc4cb953150e2dac9324b8a0294d3215e",
+      "git_sha": "5fe5ed8ca079ae4ebbe5f30f5cea33c6e34d4752"
+    },
+    "logs/watchdog.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    "g1_screen_20261206T075235Z_2915/episodes.csv": {
+      "bytes": 57223,
+      "sha256": "af94fdda127fe1fd076fad07f720c09db757639ac438787ef22717bb39cf29e0",
+      "git_sha": "5a3a0b36a470004531a7eccf3b2d99016a1b784d"
+    },
+    "g1_screen_20261206T075235Z_2915/manifest.json": {
+      "bytes": 7164,
+      "sha256": "0c3d919269e27590d711d3d7b9e4c97f051abdf571efa1a6afd1194088afe821",
+      "git_sha": "f3ee8cb0fc7f3aec814f379ddc67a7ef5a0c5a48"
+    },
+    "g1_screen_20261206T075235Z_2915/plan.json": {
+      "bytes": 4640,
+      "sha256": "c8fc9889880ef792082552d8adc4f6ea1c421d77cbd09edce099671d4e9c5108",
+      "git_sha": "f8d9be5362ded091b80bd9a9212e1671eadf6cd4"
+    },
+    "g1_smoke_20261206T073916Z_152/SHA256SUMS": {
+      "bytes": 2342,
+      "sha256": "cb5b78b1fea1e317e02958634fd7ef05d9e5fd5c3f0a001cba8b2465a091328a",
+      "git_sha": "4d484e3654d7156210f2af7ad84f5b226f558e67"
+    },
+    "g1_smoke_20261206T073916Z_152/completion.json": {
+      "bytes": 95,
+      "sha256": "c5d82bb7c219b58d8ea1ea05b1a37cba667fac753f721ddbc6165d5b5c2dd11b",
+      "git_sha": "f366e59afa59cd014586baf73c8cd6e2a5af1220"
+    },
+    "g1_smoke_20261206T073916Z_152/episodes.csv": {
+      "bytes": 8827,
+      "sha256": "8272c53c7987cfbac09d2b7350ebb44cbefcea3e9fcbe82425187b38b3340d48",
+      "git_sha": "6c548cae4c13e611f31d15fe9abb0768cac69c5e"
+    },
+    "g1_smoke_20261206T073916Z_152/launcher.log": {
+      "bytes": 14503,
+      "sha256": "19f457f03775a874f4af00ee2fb4bd1df42836b23516529d40a81395077599aa",
+      "git_sha": "fb7a70a8dadc2e241e778b7160a228489f221099"
+    },
+    "g1_smoke_20261206T073916Z_152/launcher_code_pin.txt": {
+      "bytes": 41,
+      "sha256": "2f0df5896fc9e8cf233ca4e323c50c3f3a908defd18ccc001995e0ffc629b802",
+      "git_sha": "aa695c8589f49262ea581b4edab090eff574b780"
+    },
+    "g1_smoke_20261206T073916Z_152/launcher_exit_code.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_sha": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    "g1_smoke_20261206T073916Z_152/manifest.json": {
+      "bytes": 3347,
+      "sha256": "cb5575d68fc2c8d78d9b294434a71a651b22d090fd29075a1a72656d4761c2c0",
+      "git_sha": "fbe9d66bc3fc05fd6fc4cd8e26c28089b8daf675"
+    },
+    "g1_smoke_20261206T073916Z_152/operator_review_note.txt": {
+      "bytes": 25,
+      "sha256": "c682a5f97517f4b34c2be761f031445e1cfc4a765137965b38dfb3072466fbcd",
+      "git_sha": "9cafa2f42eef9ce098353c4f5d969f9868f069ba"
+    },
+    "g1_smoke_20261206T073916Z_152/plan.json": {
+      "bytes": 1051,
+      "sha256": "c71f0d9e5a9336bd2ecdeaed513b8519877fdc5449b77b36f379fd27eec19972",
+      "git_sha": "5d9827e7759cb63602e883f888e8b935f45f23cc"
+    },
+    "g1_smoke_20261206T073916Z_152/simulator_pins.txt": {
+      "bytes": 82,
+      "sha256": "20c5d842a1cf52ce711a3c25645b0b5ca3d995928c80e0c6d9953bed8402a8c9",
+      "git_sha": "3373199db94e20b4c7af6c40f22dddd0f15592fa"
+    },
+    "g1_smoke_20261206T073916Z_152/status.json": {
+      "bytes": 75,
+      "sha256": "e71250158e8e44be3516f1df4575cba6213dfe4ecd1696ca081e83b010d6b95e",
+      "git_sha": "6059783c04127aba7a71b4f15014ca3d004be6f3"
+    },
+    "g1_smoke_20261206T073916Z_152_analysis/cells.csv": {
+      "bytes": 1145,
+      "sha256": "56f1fe5ce9b0792c9fa54a77a223de17d4caab05b7f220879c927f6a17822917",
+      "git_sha": "ebae746b2830958de6ed94ef85c545f88e57d726"
+    },
+    "g1_smoke_20261206T073916Z_152_analysis/delay_motor_055.png": {
+      "bytes": 63718,
+      "sha256": "17ec16391c5a58faf36058b03b13ed09ccdc692fd02557bea0d5caa1e4f0079c",
+      "git_sha": "a8c6835d979f385359528d528c4e664403668aa9"
+    },
+    "g1_smoke_20261206T073916Z_152_analysis/delay_sensor_055.png": {
+      "bytes": 66774,
+      "sha256": "a3814d9eb153d04cf4cd7990ecc65001f52a0c0594d10cbb86af0450d4ac82b0",
+      "git_sha": "74cdf3a20a31cd6cff4944a5a1ee58db311fe598"
+    },
+    "g1_smoke_20261206T073916Z_152_analysis/headroom.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "git_sha": "fe51488c7066f6687ef680d6bfaa4f7768ef205c"
+    }
+  },
+  "trace_inventory": {
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/healthy__derate50__d0__b0000.npz": {
+      "bytes": 3897575,
+      "sha256": "23c8d74f03f419544a3b981620901d9b48a3ee00d5237e32bdcebcd0b41d3d6f"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/healthy__stop__d0__b0000.npz": {
+      "bytes": 3897074,
+      "sha256": "845bd269a2bb0eb45ca386de401ec1a7343e46225ee54fca48bd4365b2f860a5"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/healthy__w000__d0__b0000.npz": {
+      "bytes": 3896365,
+      "sha256": "5525b789a425c9f3c435bd968d67c3832d77eef857720466086b99ac88c998f0"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/healthy__w025__d0__b0000.npz": {
+      "bytes": 4206786,
+      "sha256": "9966681f57676ef3482e08b1fe7ce76a1f7035838e39a040afbe368f095a7a7f"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/healthy__w050__d0__b0000.npz": {
+      "bytes": 4209287,
+      "sha256": "d8494a09b11a5436c002fead8c1af45f5ff4b5aac1a66b53cd16d0705664730b"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/healthy__w075__d0__b0000.npz": {
+      "bytes": 4210246,
+      "sha256": "0e56f03baa04c77190be1e3401bd28a5fe495fbf02f3bf6193b79b6b94e04c6a"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/healthy__w100__d0__b0000.npz": {
+      "bytes": 4211425,
+      "sha256": "664e2d2af04259b9775db037564767edea6f7b2d9cb8cbf05892f81fdb782a90"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/motor_055__w000__d0__b0000.npz": {
+      "bytes": 3175427,
+      "sha256": "9053d0071cbdcac7dc01bf1818fbfd2be7f6df134f7e886a03f8abfb257d32be"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/motor_055__w025__d0__b0000.npz": {
+      "bytes": 4205834,
+      "sha256": "2e507882918bcd7da05b7c985e8aa0b32e643431beec228a19b6a923ac048bb4"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/motor_055__w050__d0__b0000.npz": {
+      "bytes": 4215857,
+      "sha256": "2465cf7f0048e6b14c7c8eaa0be0b2dc1f9ea2a9470bdf5f3e2eeeb63f7ceaa0"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/motor_070__derate50__d0__b0000.npz": {
+      "bytes": 3901341,
+      "sha256": "a7b24e155feaa48cff4d8af8ea0bf899854013f7a9f6b8e9a633b4718800b261"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/motor_070__stop__d0__b0000.npz": {
+      "bytes": 3900981,
+      "sha256": "a3af7017997cd1fede5275aaa1281c760a93afa02f3c166be9c3ea89f149f1a1"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/motor_070__w000__d0__b0000.npz": {
+      "bytes": 3900091,
+      "sha256": "685e19a2119e66a1a40072d3aca90179298ac751646dd48e075ec57f868e3692"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/motor_070__w025__d0__b0000.npz": {
+      "bytes": 4220383,
+      "sha256": "42d966a6388029cad6f10ec900915a7f8210289d8ae165036597112a789d7c1a"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/motor_070__w050__d0__b0000.npz": {
+      "bytes": 4220624,
+      "sha256": "a87710627921342f77b66f5b4ee090201faa8683ce936cb27c169182d59dab3c"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/motor_070__w075__d0__b0000.npz": {
+      "bytes": 4218506,
+      "sha256": "9de5121e1acfb63025e31d6e32b4f06d827641098038febbe97c970269239b6e"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/motor_070__w100__d0__b0000.npz": {
+      "bytes": 4217196,
+      "sha256": "74a920370dfa23925af6cf23f091cf3462bee4514d310bc20ba275d60d0eaddf"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/sensor_070__derate50__d0__b0000.npz": {
+      "bytes": 3900599,
+      "sha256": "cbeddab58dcdd91a9894d61038e933b87f38bfe8749e48c6e8bc672e462c55c9"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/sensor_070__stop__d0__b0000.npz": {
+      "bytes": 3900324,
+      "sha256": "dfbc29216069ca958d0e34190db3aae9aa4a5e445ce5552441456089636b8c0a"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/sensor_070__w000__d0__b0000.npz": {
+      "bytes": 3899933,
+      "sha256": "05f4130824e6c1406a5cc7af3dd6b38b3c018df27a2b8625b1240e05413a0b0e"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/sensor_070__w025__d0__b0000.npz": {
+      "bytes": 4219139,
+      "sha256": "3222f3ddafb462a5572a19d6e4de6ca187a0db3e3a11c2722931813dc76b210f"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/sensor_070__w050__d0__b0000.npz": {
+      "bytes": 4219328,
+      "sha256": "1bc1442c666dab35d9ab30b686c467409eaee45e43954e46a131bf6568b37b6b"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/sensor_070__w075__d0__b0000.npz": {
+      "bytes": 4216746,
+      "sha256": "4495701d03d5ebcbbbb276091df969657faf1ae4c0beb3d87aee223470efe93a"
+    },
+    "/workspace/decide-runpod/runs/g1_screen_20261206T075235Z_2915/sensor_070__w100__d0__b0000.npz": {
+      "bytes": 4214314,
+      "sha256": "2d05f945a94696b74b621cdfa76c5f93003641a3289873cb187c3ef13707f06d"
+    },
+    "/workspace/decide-runpod/runs/g1_smoke_20261206T073916Z_152/healthy__derate50__d0__b0000.npz": {
+      "bytes": 984225,
+      "sha256": "b4b41433f35ff6a695ef74536e890e95a0d09d82df159fffc81d87409bd08e8b"
+    },
+    "/workspace/decide-runpod/runs/g1_smoke_20261206T073916Z_152/healthy__none__d-1__b0000.npz": {
+      "bytes": 945106,
+      "sha256": "646ad67f46fd67e9753fc44b5d1c64b94dd336aff8b4aec298f3eb0b640e6dd5"
+    },
+    "/workspace/decide-runpod/runs/g1_smoke_20261206T073916Z_152/healthy__w000__d0__b0000.npz": {
+      "bytes": 983754,
+      "sha256": "da5a6e89dcc0b09eec486450b80f121201389451638e6456ddd383376dbf1a24"
+    },
+    "/workspace/decide-runpod/runs/g1_smoke_20261206T073916Z_152/healthy__w100__d0__b0000.npz": {
+      "bytes": 1062559,
+      "sha256": "03a876e62bde41d1ec681e64911a83011293df5a0e951d03c0ba00e3564ebddd"
+    },
+    "/workspace/decide-runpod/runs/g1_smoke_20261206T073916Z_152/healthy__w100__d5__b0000.npz": {
+      "bytes": 1060201,
+      "sha256": "11a635fb86d0a975a0b1d0c1e8ee2454fefbd0e2d5183f034332bb7d1b08ec12"
+    },
+    "/workspace/decide-runpod/runs/g1_smoke_20261206T073916Z_152/motor_055__derate50__d0__b0000.npz": {
+      "bytes": 836212,
+      "sha256": "174ef505694891845be99a5717866dceacc4fb2ab565270b8d72708dfaa7e508"
+    },
+    "/workspace/decide-runpod/runs/g1_smoke_20261206T073916Z_152/motor_055__none__d-1__b0000.npz": {
+      "bytes": 743865,
+      "sha256": "caa95f909437a2566ec47bf9f5221f6756e55cd4b34a5dfdeef3b92f2c86097a"
+    },
+    "/workspace/decide-runpod/runs/g1_smoke_20261206T073916Z_152/motor_055__w000__d0__b0000.npz": {
+      "bytes": 783064,
+      "sha256": "005899af1facdf7a7deb8cd751969dc07ee5e2764227599542f19ba36a1c2257"
+    },
+    "/workspace/decide-runpod/runs/g1_smoke_20261206T073916Z_152/motor_055__w100__d0__b0000.npz": {
+      "bytes": 1059868,
+      "sha256": "b94c925888ddb41f53484b85c48f2aed401c61a6808537fc3474431e969d4c7c"
+    },
+    "/workspace/decide-runpod/runs/g1_smoke_20261206T073916Z_152/motor_055__w100__d5__b0000.npz": {
+      "bytes": 1056705,
+      "sha256": "8cc233be5f0492dbdd3906b9cce2362f71fdcb4911938d3d39249a2678bb4d3d"
+    },
+    "/workspace/decide-runpod/runs/g1_smoke_20261206T073916Z_152/sensor_055__derate50__d0__b0000.npz": {
+      "bytes": 985078,
+      "sha256": "7196100e3ce3a8e41a445f1f8d154dc96ab0e4ada4cee62c05f618bba6903a0f"
+    },
+    "/workspace/decide-runpod/runs/g1_smoke_20261206T073916Z_152/sensor_055__none__d-1__b0000.npz": {
+      "bytes": 945652,
+      "sha256": "406f98607497f6b423b0bfa22fa8905c13fc84fd8d7274caa9cf6e432281225a"
+    },
+    "/workspace/decide-runpod/runs/g1_smoke_20261206T073916Z_152/sensor_055__w000__d0__b0000.npz": {
+      "bytes": 984702,
+      "sha256": "7d22c51aae7386167c6d1db79a62ac3e2af31170c85389d9898f0792b1504e90"
+    },
+    "/workspace/decide-runpod/runs/g1_smoke_20261206T073916Z_152/sensor_055__w100__d0__b0000.npz": {
+      "bytes": 1060961,
+      "sha256": "368e3e2df2cfb77bcdf06ecb92794001f21d255b35f6aab99eeb9736912513d3"
+    },
+    "/workspace/decide-runpod/runs/g1_smoke_20261206T073916Z_152/sensor_055__w100__d5__b0000.npz": {
+      "bytes": 1058698,
+      "sha256": "a40a13bae10d2c57f2b82aa87d95c875edfabf12f9140dcca0a79d70efb15ad8"
+    }
+  },
+  "trace_location": "persistent /workspace; NPZ not copied to GitHub"
+}
