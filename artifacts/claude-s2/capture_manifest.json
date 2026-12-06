@@ -4,7 +4,7 @@
   "source_checkout_at_snapshot": "152ca8849e638234fbea493ce7a6c9d7c1e671d3",
   "pod": "aieuza0vb38x2u",
   "kind": "s2",
-  "captured_utc": "2026-12-06T07:39:21.955867+00:00",
+  "captured_utc": "2026-12-06T07:40:54.642846+00:00",
   "files": {
     "checkpoints/finetune_dr_055_s2/000021790720/_CHECKPOINT_METADATA": {
       "bytes": 258,
@@ -485,6 +485,70 @@
     "logs/finetune_dr_085_s2_train.txt": {
       "bytes": 16527,
       "sha256": "6d9af9c9a0a56ed6f3cdb2b0cfe3387aafdea731a08f86196015a61e3e7c8983"
+    },
+    "logs/memory_dr_085_s2/G1ActuatorDR-20261206-073656/checkpoints/000005406720/_CHECKPOINT_METADATA": {
+      "bytes": 258,
+      "sha256": "8e6592faf2f46a89ee783733b93a926b2785d48dcbcad4dba1292de4aa338f70"
+    },
+    "logs/memory_dr_085_s2/G1ActuatorDR-20261206-073656/checkpoints/000005406720/_METADATA": {
+      "bytes": 6948,
+      "sha256": "f75d99fcd8f551b008d3ef810aebb7e35957eb5c7772753eb3fb5c92cdb7a809"
+    },
+    "logs/memory_dr_085_s2/G1ActuatorDR-20261206-073656/checkpoints/000005406720/_sharding": {
+      "bytes": 5483,
+      "sha256": "8a688a5186a0fe6186b1fa973c3a3ec38b2c29d17a8c5ceebf8e0f52a00a3ccc"
+    },
+    "logs/memory_dr_085_s2/G1ActuatorDR-20261206-073656/checkpoints/000005406720/array_metadatas/process_0": {
+      "bytes": 3243,
+      "sha256": "d8ce9405a4f8de44505846812716c28cf61a13006fde74ae69ce92deac573282"
+    },
+    "logs/memory_dr_085_s2/G1ActuatorDR-20261206-073656/checkpoints/000005406720/commit_success.txt": {
+      "bytes": 143,
+      "sha256": "60dd32800e071d9c413339b69ad40c6fbdd11fbadc47a800279bad59a489248f"
+    },
+    "logs/memory_dr_085_s2/G1ActuatorDR-20261206-073656/checkpoints/000005406720/d/b863271014451b01af11858e69bf09da": {
+      "bytes": 7276,
+      "sha256": "07e507e053e738d737d2a5583efde09a5719592fab292691de0e05876d5eaaee"
+    },
+    "logs/memory_dr_085_s2/G1ActuatorDR-20261206-073656/checkpoints/000005406720/manifest.ocdbt": {
+      "bytes": 116,
+      "sha256": "07e6254d50584ad89cbedf85f83897e5e68cc1ed93f2728cf3745a56c8884ed8"
+    },
+    "logs/memory_dr_085_s2/G1ActuatorDR-20261206-073656/checkpoints/000005406720/ocdbt.process_0/d/19eb0c3d092015475e052cd49fe7209b": {
+      "bytes": 214,
+      "sha256": "15a8007c418de7361cbb0049dda222248902de3de67266b2d47993fb05db0a57"
+    },
+    "logs/memory_dr_085_s2/G1ActuatorDR-20261206-073656/checkpoints/000005406720/ocdbt.process_0/d/6d87d9ff8f71016547a2affc5335654c": {
+      "bytes": 121912,
+      "sha256": "d890e18e66137c257878ff305c4aebb1df6caf1d5c7d9771f8f552e9fddcd584"
+    },
+    "logs/memory_dr_085_s2/G1ActuatorDR-20261206-073656/checkpoints/000005406720/ocdbt.process_0/d/7ee5a384bedb7536be4065fc47d9dfd5": {
+      "bytes": 3357,
+      "sha256": "6550f0ac88104211051231260ab20a7f98d768205732ad2d9451fe2ddfd3f31c"
+    },
+    "logs/memory_dr_085_s2/G1ActuatorDR-20261206-073656/checkpoints/000005406720/ocdbt.process_0/d/ae76a300d0d072e5a54dcfaf71cf4aa8": {
+      "bytes": 1504000,
+      "sha256": "8a78aa967f7245b1ffe366a54a3ef7d50dbda45a5984c9540ad244d4ca61d3bf"
+    },
+    "logs/memory_dr_085_s2/G1ActuatorDR-20261206-073656/checkpoints/000005406720/ocdbt.process_0/d/baa30a72a878df60e1a7e09c5b890a21": {
+      "bytes": 1962,
+      "sha256": "6b56313a98db79f18361dd304e41ea83feced6c9240ba32545e4240459d7b5b1"
+    },
+    "logs/memory_dr_085_s2/G1ActuatorDR-20261206-073656/checkpoints/000005406720/ocdbt.process_0/d/c96e3edc047f9367ee15faf7ac6444f5": {
+      "bytes": 489,
+      "sha256": "9b0e6fcaf83d39e7f62da7fefb4082ecf541861a853ec119a6b42874c21988fb"
+    },
+    "logs/memory_dr_085_s2/G1ActuatorDR-20261206-073656/checkpoints/000005406720/ocdbt.process_0/d/db126ff723af9c2da3b701d1467dd15d": {
+      "bytes": 1005873,
+      "sha256": "fa6fba4d0212010c2eaeee21f21735d4fb20a4233bd3ce5467787fe5b8122d25"
+    },
+    "logs/memory_dr_085_s2/G1ActuatorDR-20261206-073656/checkpoints/000005406720/ocdbt.process_0/manifest.ocdbt": {
+      "bytes": 374,
+      "sha256": "5250dd52aa03041d7b26a651e8035d5aea00aa0d514e6801fe6c9553cd895191"
+    },
+    "logs/memory_dr_085_s2/G1ActuatorDR-20261206-073656/checkpoints/000005406720/ppo_network_config.json": {
+      "bytes": 874,
+      "sha256": "542c48cd9cb0c2dacab018db65dc7052ca10903cb59324f4021f0a76d8e4ec8e"
     },
     "logs/memory_dr_085_s2/G1ActuatorDR-20261206-073656/events.out.tfevents.1796542616.4f9abcbff991": {
       "bytes": 4147,
