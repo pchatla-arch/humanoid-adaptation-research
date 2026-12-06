@@ -4,7 +4,7 @@
   "source_checkout_at_snapshot": "a8452e337e955c359dd119586e6228c883ff40c5",
   "pod": "wq7n542vfmaq0j",
   "kind": "evaluation",
-  "captured_utc": "2026-12-06T07:36:09.974424+00:00",
+  "captured_utc": "2026-12-06T07:37:03.443507+00:00",
   "files": {
     "checkpoints/finetune_dr_055/000021790720/_CHECKPOINT_METADATA": {
       "bytes": 258,
@@ -265,6 +265,30 @@
     "checkpoints/nominal_s2/000202342400/ppo_network_config.json": {
       "bytes": 874,
       "sha256": "65bb111937d827d19869076926c8c088e9ad24fec2ac3d2b61ba1fbd8dae8bf4"
+    },
+    "results/gpu_confirm_n64_20261206T065439Z/finetuned/declared/actuators.json": {
+      "bytes": 3065,
+      "sha256": "6f64d7bb8575239e33f2974427646bafb419799b6ef83b951ee2f3930dec8c99"
+    },
+    "results/gpu_confirm_n64_20261206T065439Z/finetuned/declared/config.json": {
+      "bytes": 7471,
+      "sha256": "a523da336a6942196dc628befada75aeaefedbbd3ca20f6f473d151d72eea021"
+    },
+    "results/gpu_confirm_n64_20261206T065439Z/finetuned/declared/episodes.csv": {
+      "bytes": 661452,
+      "sha256": "fe291476292120ebf4fff98e1cd0884ec3c66b52577cfebc00f542e80bba070f"
+    },
+    "results/gpu_confirm_n64_20261206T065439Z/finetuned/declared/registration.json": {
+      "bytes": 2315,
+      "sha256": "60c0ed2da0e7c7875a43e7d70f6dc0238649ca73e83366b73567ee33fb0d68b0"
+    },
+    "results/gpu_confirm_n64_20261206T065439Z/finetuned/declared/report.md": {
+      "bytes": 7309,
+      "sha256": "8979300e7f00da26828906823dd5a9b80e4c820af25d3825f968f9b566964b95"
+    },
+    "results/gpu_confirm_n64_20261206T065439Z/finetuned/declared/summary.json": {
+      "bytes": 47680,
+      "sha256": "4c65b45e2408c86c8b87537298881a8c0b84ccda76d8e24dbf00ab2b098b632e"
     },
     "results/gpu_confirm_n64_20261206T065439Z/nominal/declared/actuators.json": {
       "bytes": 3065,
