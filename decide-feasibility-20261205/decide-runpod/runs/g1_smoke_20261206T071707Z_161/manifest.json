@@ -1,0 +1,195 @@
+{
+  "status": "registered_before_physics",
+  "protocol": "DECIDE diagnostic v1, onset-informed fixed interventions",
+  "split": "development",
+  "source_commit": "012c30810c4a5d4d062327b96c2cbea06c0a1410",
+  "runner_sha256": "e9736a6711d2df32440a0a3f56ec4b65a707e5c6823add3dc50fbde8fbf838b0",
+  "bench_sha256": "ef7d46966728cabd80608702f1050a45624cd75eb0baa7184dba26854e7140a4",
+  "research_commit": "d9ba66390b0c21ca0c5ad05e0b8b2ece5ef5c900",
+  "seed": 61050,
+  "episodes": 2,
+  "batch": 2,
+  "steps": 300,
+  "dt_s": 0.02,
+  "stage": "smoke",
+  "families": {
+    "healthy": [
+      1.0,
+      1.0
+    ],
+    "motor_070": [
+      0.7,
+      1.0
+    ],
+    "sensor_070": [
+      1.0,
+      0.7
+    ],
+    "motor_055": [
+      0.55,
+      1.0
+    ],
+    "sensor_055": [
+      1.0,
+      0.55
+    ]
+  },
+  "actions": {
+    "w000": [
+      0.0,
+      1.0
+    ],
+    "w025": [
+      0.25,
+      1.0
+    ],
+    "w050": [
+      0.5,
+      1.0
+    ],
+    "w075": [
+      0.75,
+      1.0
+    ],
+    "w100": [
+      1.0,
+      1.0
+    ],
+    "derate50": [
+      0.0,
+      0.5
+    ],
+    "stop": [
+      0.0,
+      0.0
+    ]
+  },
+  "cells": [
+    [
+      "healthy",
+      "none",
+      -1
+    ],
+    [
+      "healthy",
+      "w000",
+      0
+    ],
+    [
+      "healthy",
+      "w100",
+      0
+    ],
+    [
+      "healthy",
+      "derate50",
+      0
+    ],
+    [
+      "healthy",
+      "w100",
+      5
+    ],
+    [
+      "motor_055",
+      "none",
+      -1
+    ],
+    [
+      "motor_055",
+      "w000",
+      0
+    ],
+    [
+      "motor_055",
+      "w100",
+      0
+    ],
+    [
+      "motor_055",
+      "derate50",
+      0
+    ],
+    [
+      "motor_055",
+      "w100",
+      5
+    ],
+    [
+      "sensor_055",
+      "none",
+      -1
+    ],
+    [
+      "sensor_055",
+      "w000",
+      0
+    ],
+    [
+      "sensor_055",
+      "w100",
+      0
+    ],
+    [
+      "sensor_055",
+      "derate50",
+      0
+    ],
+    [
+      "sensor_055",
+      "w100",
+      5
+    ]
+  ],
+  "impl": "jax",
+  "devices": [
+    "cpu:0"
+  ],
+  "max_minutes": 30.0,
+  "checkpoint_sha256": {
+    "nominal": "d7ae0f453fceed41edb9ce5268af8087051eb4c15b9f2f188ef0ccc94d737ab8"
+  },
+  "heuristic_sha256": "10842d8ba0b7cd4946bf6747495aa0e635421d92e021c951f6068dee38c12f10",
+  "wm_sha256": null,
+  "rls": {
+    "forgetting": 0.9,
+    "initial_cov": 1000.0,
+    "prior_gain": 1.0,
+    "gain_min": 0.2,
+    "gain_max": 1.5,
+    "ewma": 0.9,
+    "min_excitation_rad": 0.001
+  },
+  "heuristic": {
+    "min_samples": 10,
+    "max_residual_rms": 0.02,
+    "min_excitation_rad": 0.02,
+    "dead_band": 0.1,
+    "max_age_steps": 3
+  },
+  "telemetry": {
+    "position_noise_rad": 0.002,
+    "torque_noise_nm": 0.5,
+    "position_bias_rad": 0.0,
+    "torque_bias_nm": 0.0,
+    "torque_scale": 1.0,
+    "latency_min": 1,
+    "latency_max": 3,
+    "dropout": 0.02,
+    "bound_position_rad": 0.006,
+    "bound_torque_nm": 1.5,
+    "velocity_error_rad_s": 0.5,
+    "bound_velocity_rad_s": 0.5
+  },
+  "correction_limit_rad": 0.2,
+  "slew_limit_rad_s": 2.0,
+  "loss": "original planar velocity command; cap 4; terminated ticks charged 4",
+  "scheduled_arms": "privileged onset only, no fault type or severity passed to correction",
+  "versions": {
+    "jax": "0.12.0.1",
+    "mujoco": "3.16.0",
+    "mujoco-mjx": "3.16.0",
+    "brax": "0.14.2",
+    "warp-lang": "1.18.0"
+  }
+}
